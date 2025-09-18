@@ -377,12 +377,13 @@
   const menuBtn = document.getElementById("menu-btn");
   const mobileMenu = document.getElementById("mobile-menu");
   const desktopServices = document.getElementById("services-section");
+  const desktopProducts = document.getElementById("products-section");
 
-  // Always hide desktop services when mobile menu is opened
+  // Always hide desktop dropdowns when mobile menu is opened
   menuBtn.addEventListener("click", () => {
     mobileMenu.classList.toggle("hidden");
-
-   desktopServices.classList.add("hidden");
+    desktopServices.classList.add("hidden");
+    desktopProducts.classList.add("hidden");
   });
 
   // Dropdown toggle (for Services, Products etc.)
@@ -394,22 +395,23 @@
       const dropdown = document.getElementById(dropdownId);
       dropdown.classList.toggle("hidden");
 
-       // If mobile Services dropdown is open → hide desktop services
-      if (dropdownId === "mobile-services" && !dropdown.classList.contains("hidden")) {
+      // If mobile Services or Products dropdown is open → hide desktop ones
+      if ((dropdownId === "mobile-services" || dropdownId === "mobile-products") 
+          && !dropdown.classList.contains("hidden")) {
         desktopServices.classList.add("hidden");
+        desktopProducts.classList.add("hidden");
       }
-      
     });
   });
 
-   // Extra safety: hide desktop dropdown on window resize to mobile
+  // Extra safety: hide desktop dropdowns on window resize to mobile
   window.addEventListener("resize", () => {
     if (window.innerWidth < 768) {
       desktopServices.classList.add("hidden");
+      desktopProducts.classList.add("hidden");
     }
   });
 </script>
-
 
     <!-- Hero Section -->
   <section 
