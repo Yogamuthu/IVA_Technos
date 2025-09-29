@@ -22,6 +22,7 @@
 
     <script src="./js/tailwindbrowser.js"></script>
 
+    <script src="./js/aos.js"></script>
 </head>
 <body class="bg-black">
    <!-- Header -->
@@ -425,10 +426,10 @@
     
     <!-- Left Content -->
     <div class="w-full lg:w-1/2 text-center lg:text-left">
-      <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug">
+      <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug" data-aos="fade-in" data-aos-delay="100">
         H200 – DIAGNOSTIC SCAN TOOL <br class="hidden sm:block"/>(HANDHELD DEVICE)
       </h1>
-      <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0">
+      <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0" data-aos="fade-in" data-aos-delay="400">
         Diagnostic scan designed to diagnose the errors logged in the ECUs used in heavy vehicles. 
         The communication between the devices is secure and built on state-of-the-art technologies.
       </p>
@@ -436,7 +437,7 @@
 
     <!-- Right Image -->
     <div class="w-full lg:w-1/2 flex justify-center">
-      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl">
+      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl" data-aos="fade-in" data-aos-delay="200">
         <div class="h-[120px] md:h-[160px] lg:h-[220px] xl:h-[280px] w-full rounded-lg flex items-center justify-center overflow-hidden">
           <img src="./images/products/handheld_diagnostic_scan_tool/handshield_diagnostic_scan_tool.webp" 
                alt="H200 – DIAGNOSTIC SCAN TOOL (HANDHELD DEVICE)" 
@@ -692,6 +693,12 @@
   </div>
 </footer>
 
+<script>
+  AOS.init({
+    duration: 1000, 
+    once: true     
+  });
+</script>
 
 </body>
 </html>
