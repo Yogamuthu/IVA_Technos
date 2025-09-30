@@ -248,7 +248,7 @@
 
   
   <section id="services-section" 
-    class="backdrop hidden hidden fixed top-22 left-0 w-full bg-black/50 
+    class="backdrop hidden fixed top-22 left-0 w-full bg-black/50 
            border-t border-white/20 shadow-lg z-40">
           
     <div class="max-w-full flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
@@ -307,7 +307,7 @@
   </section>
 
   <section id="products-section" 
-    class="backdrop hidden hidden fixed top-22 left-0 w-full bg-black/50 
+    class="backdrop hidden fixed top-22 left-0 w-full bg-black/50 
            border-t border-white/20 shadow-lg z-40">
          
     <div class="max-w-full flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
@@ -391,34 +391,47 @@
 
       <!--- Dropdown Script For Desktop view --->
 <script>
-  const servicesSection = document.getElementById("services-section");
-  const productsSection = document.getElementById("products-section");
+  document.addEventListener("DOMContentLoaded", () => {
+    const servicesSection = document.getElementById("services-section");
+    const productsSection = document.getElementById("products-section");
+    const servicesBtn = document.getElementById("servicesBtn");
+    const productsBtn = document.getElementById("productsBtn");
 
-  function toggleServices() {
-    // Close products when opening services
-    productsSection.classList.add("hidden");
-    servicesSection.classList.toggle("hidden");
-  }
-
-  function toggleProducts() {
-    // Close services when opening products
-    servicesSection.classList.add("hidden");
-    productsSection.classList.toggle("hidden");
-  }
-
-  // Close both when clicking outside
-  document.addEventListener("click", function (e) {
-    if (
-      !servicesSection.contains(e.target) &&
-      !productsSection.contains(e.target) &&
-      !e.target.closest("#servicesBtn") &&   // your Services button ID
-      !e.target.closest("#productsBtn")      // your Products button ID
-    ) {
-      servicesSection.classList.add("hidden");
+    function toggleServices() {
       productsSection.classList.add("hidden");
+      servicesSection.classList.toggle("hidden");
     }
+
+    function toggleProducts() {
+      servicesSection.classList.add("hidden");
+      productsSection.classList.toggle("hidden");
+    }
+
+    servicesBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleServices();
+    });
+
+    productsBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleProducts();
+    });
+
+    // Close both when clicking outside
+    document.addEventListener("click", function (e) {
+      if (
+        !servicesSection.contains(e.target) &&
+        !productsSection.contains(e.target) &&
+        !servicesBtn.contains(e.target) &&
+        !productsBtn.contains(e.target)
+      ) {
+        servicesSection.classList.add("hidden");
+        productsSection.classList.add("hidden");
+      }
+    });
   });
 </script>
+
 
             <!--- Dropdown Script For Mobile view --->
 <script>
@@ -431,7 +444,7 @@
   const mobileServices = document.getElementById("mobile-services");
   const mobileProducts = document.getElementById("mobile-products");
 
-  // Always hide desktop dropdowns when mobile menu is opened
+  // Always hide dropdowns when mobile menu is opened
   menuBtn.addEventListener("click", () => {
     mobileMenu.classList.toggle("hidden");
     desktopServices.classList.add("hidden");
@@ -449,14 +462,18 @@
       const dropdownId = btn.getAttribute("data-dropdown");
       const dropdown = document.getElementById(dropdownId);
 
+      const isOpen = !dropdown.classList.contains("hidden");
+
       // Close all dropdowns first
       mobileServices.classList.add("hidden");
       mobileProducts.classList.add("hidden");
       desktopServices.classList.add("hidden");
       desktopProducts.classList.add("hidden");
 
-      // Toggle only the clicked one
-      dropdown.classList.toggle("hidden");
+      // If the clicked one was not open → open it
+      if (!isOpen) {
+        dropdown.classList.remove("hidden");
+      }
     });
   });
 
@@ -484,6 +501,7 @@
     }
   });
 </script>
+
 
 
      <!-- Hero Section Starts-->
@@ -716,7 +734,7 @@
       <h3 class="text-base md:text-lg lg:text-xl text-white font-semibold mb-4">Company</h3>
       <ul class="space-y-2 md:space-y-3">
         <li><a href="./About_Us.html" class="text-xs md:text-sm lg:text-base hover:text-[#858585]">About US</a></li>
-        <li><a href="./Services.html" onclick="toggleServices()" class="text-xs md:text-sm lg:text-base hover:text-[#858585]">Services</a></li>
+        <li><a href="./Services.html" class="text-xs md:text-sm lg:text-base hover:text-[#858585]">Services</a></li>
         <li><a href="./Products.html" class="text-xs md:text-sm lg:text-base hover:text-[#858585]">Products</a></li>
       </ul>
     </div>

@@ -38,14 +38,14 @@
 <body class="bg-black scroll-smooth overflow-x-hidden">
 
   <!-- Header -->
-  <header class="header absolute fixed top-0 left-0 w-full shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
         </a>    
 
         <nav class="hidden md:flex items-center md:text-sm lg:text-lg text-white xl:ms-20 xl:pl-10">
-          <a href="./index.html" class="relative font-medium whitespace-nowrap w-fit after:content-[''] after:block after:w-6 after:h-[2px] after:bg-[#298000] after:mx-auto md:px-4 lg:px-5 xl:px-6">      
+          <a href="./index.html" class="whitespace-nowrap hover:text-[#43C400] md:px-4 lg:px-5 xl:px-6">      
             Home
           </a>
           <a href="./About_Us.html" class="whitespace-nowrap hover:text-[#43C400] md:px-4 lg:px-5 xl:px-6">About Us</a>
@@ -61,7 +61,7 @@
             </button>
           </div>
           <div class="md:px-4 lg:px-5 xl:px-6 flex items-center">
-            <a href="./Products.html" class="whitespace-nowrap hover:text-[#43C400]">
+            <a href="./Products.html" class="relative font-medium whitespace-nowrap w-fit after:content-[''] after:block after:w-6 after:h-[2px] after:bg-[#298000] after:mx-auto">
               Products
             </a>
             <button id="productsBtn" onclick="toggleProducts()" class="group ml-1 flex flex-shrink-0 items-center">
@@ -94,9 +94,7 @@
     <div id="mobile-menu" class="hidden md:hidden bg-black/30  backdrop-blur-lg text-white  border-t border-white/20 px-7 py-4 space-y-3  
            shadow-lg z-40">
 
-      <a href="./index.html"  class="relative inline-block font-medium whitespace-nowrap w-fit 
-          after:content-[''] after:absolute after:left-1/2 after:bottom-0 
-          after:-translate-x-1/2 after:w-6 after:h-[2px] after:bg-[#298000]">Home</a>
+      <a href="./index.html" class="block hover:text-[#43C400]">Home</a>
       <a href="./About_Us.html" class="block hover:text-[#43C400]">About Us</a>
 
       <!-- Mobile Services dropdown -->
@@ -153,7 +151,7 @@
        <!-- Mobile Products dropdown -->
       <div>
         <div class="flex items-center justify-between w-full">
-            <a href="./Products.html" class="relative whitespace-nowrap w-fit">
+            <a href="./Products.html" class="relative font-medium whitespace-nowrap w-fit after:content-[''] after:block after:w-6 after:h-[2px] after:bg-[#298000] after:mx-auto">
                Products
             </a>
             <button data-dropdown="mobile-products" class="flex items-center">
@@ -197,7 +195,7 @@
           </a><br/>
           <a href="./T4_Test_Rig.html" class="pt-1 inline-flex items-center gap-3 block hover:text-[#43C400]">
             <span class="inline-flex items-center justify-center w-6 h-6 rounded-md bg-white shadow"><img src="./images/header/turn_right.webp" class="w-3 h-3"></span>
-            <span class="font-medium">T4 – Test Rig</span>
+            <span class="font-medium text-[#43C400]">T4 – Test Rig</span>
           </a><br/>
            <a href="./H200_Wireless_OBD_Dongle.html" class="pt-1 inline-flex items-center gap-3 block hover:text-[#43C400]">
             <span class="inline-flex items-center justify-center w-6 h-6 rounded-md bg-white shadow"><img src="./images/header/turn_right.webp" class="w-3 h-3"></span>
@@ -222,7 +220,7 @@
       <a href="./Contact.html" class="block hover:text-[#43C400]">Contact</a><br/>
 
       <a href="#">
-        <button class="-mt-2 md:mt-0 w-full px-4 py-2 text-white flex items-center justify-center gap-2 bg-[#298000] hover:bg-[#1F6300] text-white rounded-md font-medium shadow-md">
+        <button class="-mt-2.5 md:mt-0 w-full px-4 py-2 text-white flex items-center justify-center gap-2 bg-[#298000] hover:bg-[#1F6300] text-white rounded-md font-medium shadow-md">
          <img src="./images/header/phone.webp" class="w-4 h-4"> Call
         </button>
       </a>
@@ -234,10 +232,10 @@
 
   
   <section id="services-section" 
-    class="backdrop hidden hidden fixed top-22 left-0 w-full bg-black/50 
+    class="backdrop hidden fixed top-22 left-0 w-full bg-black/50 
            border-t border-white/20 shadow-lg z-40">
           
-    <div class="max-w-full flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
+    <div class="flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
        <!-- Left: title -->
       <div class="grid grid-cols-1 xl:min-w-[100px] md:pl-[28px] lg:pl-[50px] xl:pl-[75px]">
           <h2 class="md:text-xl lg:text-2xl xl:text-3xl font-bold leading-tight text-white">OUR<br>SERVICES</h2>
@@ -296,7 +294,7 @@
     class="backdrop hidden hidden fixed top-22 left-0 w-full bg-black/50 
            border-t border-white/20 shadow-lg z-40">
          
-    <div class="max-w-full flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
+    <div class="flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
        <!-- Left: title -->       
       <div class="grid grid-cols-1 xl:min-w-[100px] md:pl-[28px] lg:pl-[50px] xl:pl-[75px]">
           <h2 class="md:text-xl lg:text-2xl xl:text-3xl font-bold leading-tight text-white">OUR<br>PRODUCTS</h2>
@@ -342,7 +340,7 @@
         </a>
         <a href="./T4_Test_Rig.html" class="inline-flex items-center gap-3 hover:text-[#43C400]">
           <span class="inline-flex items-center justify-center md:w-7 md:h-7 lg:w-8 lg:h-8 xl:w-9 xl:h-9 rounded-md bg-white text-green-700 shadow"><img src="./images/header/turn_right.webp" class="md:w-4 md:h-4 lg:w-4 lg:h-4 xl:w-5 xl:h-5"></span>
-          <span class="md:text-base lg:text-lg xl:text-xl font-medium">T4 – Test Rig</span>
+          <span class="md:text-base lg:text-lg xl:text-xl font-medium text-[#43C400]">T4 – Test Rig</span>
         </a>
         <a href="./H200_Wireless_OBD_Dongle.html" class="inline-flex items-center gap-3 hover:text-[#43C400]">
           <span class="inline-flex items-center justify-center md:w-7 md:h-7 lg:w-8 lg:h-8 xl:w-9 xl:h-9 rounded-md bg-white text-green-700 shadow"><img src="./images/header/turn_right.webp" class="md:w-4 md:h-4 lg:w-4 lg:h-4 xl:w-5 xl:h-5"></span>
@@ -375,36 +373,49 @@
 
 </style>
 
-      <!--- Dropdown Script For Desktop view --->
+     <!--- Dropdown Script For Desktop view --->
 <script>
-  const servicesSection = document.getElementById("services-section");
-  const productsSection = document.getElementById("products-section");
+  document.addEventListener("DOMContentLoaded", () => {
+    const servicesSection = document.getElementById("services-section");
+    const productsSection = document.getElementById("products-section");
+    const servicesBtn = document.getElementById("servicesBtn");
+    const productsBtn = document.getElementById("productsBtn");
 
-  function toggleServices() {
-    // Close products when opening services
-    productsSection.classList.add("hidden");
-    servicesSection.classList.toggle("hidden");
-  }
-
-  function toggleProducts() {
-    // Close services when opening products
-    servicesSection.classList.add("hidden");
-    productsSection.classList.toggle("hidden");
-  }
-
-  // Close both when clicking outside
-  document.addEventListener("click", function (e) {
-    if (
-      !servicesSection.contains(e.target) &&
-      !productsSection.contains(e.target) &&
-      !e.target.closest("#servicesBtn") &&   // your Services button ID
-      !e.target.closest("#productsBtn")      // your Products button ID
-    ) {
-      servicesSection.classList.add("hidden");
+    function toggleServices() {
       productsSection.classList.add("hidden");
+      servicesSection.classList.toggle("hidden");
     }
+
+    function toggleProducts() {
+      servicesSection.classList.add("hidden");
+      productsSection.classList.toggle("hidden");
+    }
+
+    servicesBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleServices();
+    });
+
+    productsBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleProducts();
+    });
+
+    // Close both when clicking outside
+    document.addEventListener("click", function (e) {
+      if (
+        !servicesSection.contains(e.target) &&
+        !productsSection.contains(e.target) &&
+        !servicesBtn.contains(e.target) &&
+        !productsBtn.contains(e.target)
+      ) {
+        servicesSection.classList.add("hidden");
+        productsSection.classList.add("hidden");
+      }
+    });
   });
 </script>
+
 
             <!--- Dropdown Script For Mobile view --->
 <script>
@@ -417,7 +428,7 @@
   const mobileServices = document.getElementById("mobile-services");
   const mobileProducts = document.getElementById("mobile-products");
 
-  // Always hide desktop dropdowns when mobile menu is opened
+  // Always hide dropdowns when mobile menu is opened
   menuBtn.addEventListener("click", () => {
     mobileMenu.classList.toggle("hidden");
     desktopServices.classList.add("hidden");
@@ -435,14 +446,18 @@
       const dropdownId = btn.getAttribute("data-dropdown");
       const dropdown = document.getElementById(dropdownId);
 
+      const isOpen = !dropdown.classList.contains("hidden");
+
       // Close all dropdowns first
       mobileServices.classList.add("hidden");
       mobileProducts.classList.add("hidden");
       desktopServices.classList.add("hidden");
       desktopProducts.classList.add("hidden");
 
-      // Toggle only the clicked one
-      dropdown.classList.toggle("hidden");
+      // If the clicked one was not open → open it
+      if (!isOpen) {
+        dropdown.classList.remove("hidden");
+      }
     });
   });
 
@@ -739,7 +754,7 @@
       <h3 class="text-base md:text-lg lg:text-xl text-white font-semibold mb-4">Company</h3>
       <ul class="space-y-2 md:space-y-3">
         <li><a href="./About_Us.html" class="text-xs md:text-sm lg:text-base hover:text-[#858585]">About US</a></li>
-        <li><a href="./Services.html" onclick="toggleServices()" class="text-xs md:text-sm lg:text-base hover:text-[#858585]">Services</a></li>
+        <li><a href="./Services.html" class="text-xs md:text-sm lg:text-base hover:text-[#858585]">Services</a></li>
         <li><a href="./Products.html" class="text-xs md:text-sm lg:text-base hover:text-[#858585]">Products</a></li>
       </ul>
     </div>
