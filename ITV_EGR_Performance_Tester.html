@@ -23,12 +23,25 @@
     <script src="./js/tailwindbrowser.js"></script>
 
     <script src="./js/aos.js"></script>
-    
+
+<style>
+    .header {
+  position: fixed;         
+  top: 0;
+  left: 0;
+  width: 100%;           
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(12px);    
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  z-index: 50;
+}
+</style>
+
 </head>
 <body class="bg-black">
 
    <!-- Header -->
-  <header class="absolute fixed md:sticky top-0 left-0 w-full bg-black/30 backdrop-blur-md shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
@@ -426,10 +439,10 @@
     
     <!-- Left Content -->
     <div class="w-full lg:w-1/2 text-center lg:text-left">
-      <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug">
+      <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug" data-aos="fade-in" data-aos-delay="100">
         INTAKE THROTTLE VALVE (ITV/EGR) <br class="hidden sm:block"/>PERFORMANCE TESTER
       </h1>
-      <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0">
+      <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0" data-aos="fade-in" data-aos-delay="400">
         Intake Throttle Valve (ITV/EGR) Performance Tester is a diagnostic and testing system designed 
         to evaluate the functionality, responsiveness, and performance 
         of the Intake Throttle Valve in Internal Combustion Engines, 
@@ -439,11 +452,11 @@
 
     <!-- Right Image -->
     <div class="w-full lg:w-1/2 flex justify-center">
-      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl">
+      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl" data-aos="fade-in" data-aos-delay="200">
         <div class="h-[120px] md:h-[160px] lg:h-[220px] xl:h-[280px] w-full rounded-lg flex items-center justify-center overflow-hidden">
           <img src="./images/products/intake_throttle_valve_performance_tester/ITV_EGR_Tester.webp" 
                alt="INTAKE THROTTLE VALVE (ITV/EGR) PERFORMANCE TESTER" 
-               class="h-full w-auto object-contain">
+               class="h-full w-auto object-contain" data-aos="fade-in" data-aos-delay="300">
         </div>
       </div>
     </div>
@@ -456,63 +469,63 @@
     <!-- Features -->
 <section class="py-8 md:py-16 px-6 md:px-7 lg:px-12.5 xl:px-20 mx-auto">
 
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12">POWERFUL DIAGNOSTIC FEATURES</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12" data-aos="fade-in" data-aos-delay="500">POWERFUL DIAGNOSTIC FEATURES</h2>
 
     <!-- Responsive Grid -->
     <div class="grid gap-4 md:gap-6 sm:grid-cols-2 lg:grid-cols-3">
       
       <!-- Card - 1 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/intake_throttle_valve_performance_tester/dashboard.webp" alt="Throttle Valve Response Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/intake_throttle_valve_performance_tester/dashboard.webp" alt="Throttle Valve Response Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Throttle Valve Testing</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Measures the opening and closing speed of the intake throttle valve to ensure accurate airflow control.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Throttle Valve Testing</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Measures the opening and closing speed of the intake throttle valve to ensure accurate airflow control.</p>
       </div>
 
       <!-- Card - 2 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/intake_throttle_valve_performance_tester/data_analysis.webp" alt="EGR Interaction Analysis" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/intake_throttle_valve_performance_tester/data_analysis.webp" alt="EGR Interaction Analysis" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">EGR Interaction Analysis</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Evaluates how the throttle valve operates in conjunction with the EGR system for optimal emissions control.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">EGR Interaction Analysis</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Evaluates how the throttle valve operates in conjunction with the EGR system for optimal emissions control.</p>
       </div>
 
       <!-- Card - 3 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/intake_throttle_valve_performance_tester/warning.webp" alt="Idle Stability Monitoring" class="w-6 md:w-6 lg:w-7 xl:w-8 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/intake_throttle_valve_performance_tester/warning.webp" alt="Idle Stability Monitoring" class="w-6 md:w-6 lg:w-7 xl:w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Idle Stability Monitoring</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Monitors idle RPM and ensures the throttle valve maintains engine stability at low speeds.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Idle Stability Monitoring</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Monitors idle RPM and ensures the throttle valve maintains engine stability at low speeds.</p>
       </div>
 
       <!-- Card - 4 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/intake_throttle_valve_performance_tester/wave_square.webp" alt="Electronic Actuator Diagnostics" class="w-6 md:w-6 lg:w-7 xl:w-8 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/intake_throttle_valve_performance_tester/wave_square.webp" alt="Electronic Actuator Diagnostics" class="w-6 md:w-6 lg:w-7 xl:w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Electronic Actuator Diagnostics</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Tests the electrical actuation system for the throttle valve to detect faults or delays in response.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Electronic Actuator Diagnostics</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Tests the electrical actuation system for the throttle valve to detect faults or delays in response.</p>
       </div>
 
       <!-- Card - 5 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/intake_throttle_valve_performance_tester/sensor.webp" alt="Position Sensor Verification" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/intake_throttle_valve_performance_tester/sensor.webp" alt="Position Sensor Verification" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Position Sensor Verification</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Validates throttle position sensors for accurate feedback to the ECU and proper engine operation.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Position Sensor Verification</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Validates throttle position sensors for accurate feedback to the ECU and proper engine operation.</p>
       </div>
 
       <!-- Card - 6 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/intake_throttle_valve_performance_tester/organization_chart.webp" alt="Data Logging & Performance Analysis" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/intake_throttle_valve_performance_tester/organization_chart.webp" alt="Data Logging & Performance Analysis" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Data Logging & Performance Analysis</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Records valve performance over time, providing analytics for engine efficiency and emission compliance.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Data Logging & Performance Analysis</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Records valve performance over time, providing analytics for engine efficiency and emission compliance.</p>
       </div>
     </div>
   
@@ -523,20 +536,20 @@
     <!-- Specifications -->
 <section class="px-6 md:px-7 lg:px-12.5 xl:px-20 py-1 md:py-6 text-white mx-auto pb-10 md:pb-12">
   
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12">TECHNICAL SPECIFICATIONS</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12" data-aos="fade-in" data-aos-delay="100">TECHNICAL SPECIFICATIONS</h2>
 
     <!-- Table (visible on md and larger screens) -->
     <div class="hidden md:block rounded-xl shadow-md overflow-hidden">
       <div class="overflow-x-auto">
         <table class="w-full min-w-[600px]">
           <thead class="bg-[#298000] md:text-base lg:text-lg xl:text-xl text-white">
-            <tr>
+            <tr data-aos="fade-in" data-aos-delay="100">
                 <th class="text-left py-4 px-6">FEATURES</th>
                 <th class="text-left py-4 px-6">SCOPE</th>
                 <th class="text-left py-4 px-6">SPECIFICATIONS</th>
             </tr>
             </thead>
-            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg">
+            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg" data-aos="fade-in" data-aos-delay="200">
             <tr>
                 <td class="py-4 px-6 font-medium">Throttle Valve Testing</td>
                 <td class="py-4 px-6">Engine calibration labs, service centers</td>
@@ -588,99 +601,115 @@
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-          <img src="./images/products/intake_throttle_valve_performance_tester/throttle_plate.webp" alt="Throttle Valve Testing" class="w-7 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/intake_throttle_valve_performance_tester/throttle_plate.webp" alt="Throttle Valve Testing" class="w-7 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
           
-          <h3 class="font-bold text-base">Throttle Valve Testing</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Throttle Valve Testing</h3>
         </div>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Scope: </span>Engine calibration labs, service centers</p>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Specifications: </span>Measures valve opening and closing speed for airflow accuracy</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Engine calibration labs, service centers</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Measures valve opening and closing speed for airflow accuracy</p>
       </div>
 
       <!-- Repeat for each spec -->
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/intake_throttle_valve_performance_tester/search_file.webp" alt="EGR Interaction Analysis" class="w-7 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/intake_throttle_valve_performance_tester/search_file.webp" alt="EGR Interaction Analysis" class="w-7 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">EGR Interaction Analysis</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">EGR Interaction Analysis</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>Emission testing, efficiency optimization</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span>Checks throttle and EGR coordination for emission control</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Emission testing, efficiency optimization</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Checks throttle and EGR coordination for emission control</p>
       </div>
 
        <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/intake_throttle_valve_performance_tester/monitor.webp" alt="Windows-Based Testing" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/intake_throttle_valve_performance_tester/monitor.webp" alt="Windows-Based Testing" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Windows-Based Testing</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Windows-Based Testing</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>Single and multi-unit testing</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span>Runs via Windows app with configurable sequences</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Single and multi-unit testing</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Runs via Windows app with configurable sequences</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/intake_throttle_valve_performance_tester/profit_report.webp" alt="Electronic Actuator Diagnostics" class="w-6 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/intake_throttle_valve_performance_tester/profit_report.webp" alt="Electronic Actuator Diagnostics" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Electronic Actuator Diagnostics</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Electronic Actuator Diagnostics</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Vehicle service centers, ECU calibration</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Tests electrical actuation system for faults or delays in throttle valve response</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Vehicle service centers, ECU calibration</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p> 
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Tests electrical actuation system for faults or delays in throttle valve response</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/intake_throttle_valve_performance_tester/sensor_1.webp" alt="Position Sensor Verification" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/intake_throttle_valve_performance_tester/sensor_1.webp" alt="Position Sensor Verification" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Position Sensor Verification</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Position Sensor Verification</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Engine performance tuning, sensor calibration labs</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Validates throttle position sensors for accurate ECU feedback and engine operation</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Engine performance tuning, sensor calibration labs</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p> 
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Validates throttle position sensors for accurate ECU feedback and engine operation</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/intake_throttle_valve_performance_tester/bar_graph.webp" alt="Data Logging & Analysis" class="w-6 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/intake_throttle_valve_performance_tester/bar_graph.webp" alt="Data Logging & Analysis" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Data Logging & Analysis</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Data Logging & Analysis</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> R&D, efficiency studies</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Logs performance data for analysis and compliance</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">R&D, efficiency studies</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p> 
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Logs performance data for analysis and compliance</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/intake_throttle_valve_performance_tester/ecg_lines.webp" alt="Current & Voltage Monitoring" class="w-6 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/intake_throttle_valve_performance_tester/ecg_lines.webp" alt="Current & Voltage Monitoring" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Current & Voltage Monitoring</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Current & Voltage Monitoring</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Engine durability testing</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Continuously tracks electrical parameters</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Engine durability testing</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p> 
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Continuously tracks electrical parameters</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/intake_throttle_valve_performance_tester/factory.webp" alt="Rugged Industrial Design" class="w-7 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/intake_throttle_valve_performance_tester/factory.webp" alt="Rugged Industrial Design" class="w-7 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Rugged Industrial Design</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Rugged Industrial Design</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Industrial applications</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Waterproof 12V/24V system with CAN driver</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Industrial applications</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p> 
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Waterproof 12V/24V system with CAN driver</p>
       </div>
     </div>
   

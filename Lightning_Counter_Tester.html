@@ -23,12 +23,25 @@
     <script src="./js/tailwindbrowser.js"></script>
 
     <script src="./js/aos.js"></script>
-    
+
+<style>
+    .header {
+  position: fixed;         
+  top: 0;
+  left: 0;
+  width: 100%;           
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(12px);    
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  z-index: 50;
+}
+</style>
+
 </head>
 <body class="bg-black">
 
    <!-- Header -->
-  <header class="absolute fixed md:sticky top-0 left-0 w-full bg-black/30 backdrop-blur-md shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
@@ -427,10 +440,10 @@
     
     <!-- Left Content -->
     <div class="w-full lg:w-1/2 text-center lg:text-left">
-        <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug">
+        <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug" data-aos="fade-in" data-aos-delay="100">
             LIGHTNING ARRESTER, COUNTER, AND TESTER 
         </h1>
-        <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0">
+        <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0" data-aos="fade-in" data-aos-delay="400">
             A Lightning Arrester, Counter, and Tester 
             is a comprehensive protection and monitoring system 
             used in electrical networks to safeguard equipment 
@@ -442,11 +455,11 @@
 
     <!-- Right Image -->
     <div class="w-full lg:w-1/2 flex justify-center">
-      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl">
+      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl" data-aos="fade-in" data-aos-delay="200">
         <div class="h-[120px] md:h-[160px] lg:h-[220px] xl:h-[280px] w-full rounded-lg flex items-center justify-center overflow-hidden">
           <img src="./images/products/lightning_arrester/lightning_arrester.webp" 
                alt="LIGHTNING ARRESTER, COUNTER, AND TESTER" 
-               class="h-full w-auto object-contain">
+               class="h-full w-auto object-contain" data-aos="fade-in" data-aos-delay="300">
         </div>
       </div>
     </div>
@@ -459,63 +472,63 @@
     <!-- Features -->
 <section class="py-8 md:py-16 px-6 md:px-7 lg:px-12.5 xl:px-20 mx-auto">
 
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12">POWERFUL DIAGNOSTIC FEATURES</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12" data-aos="fade-in" data-aos-delay="500">POWERFUL DIAGNOSTIC FEATURES</h2>
 
     <!-- Responsive Grid -->
     <div class="grid gap-4 md:gap-6 sm:grid-cols-2 lg:grid-cols-3">
       
       <!-- Card - 1 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/lightning_arrester/surge_protection.webp" alt="Surge Protection" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/lightning_arrester/surge_protection.webp" alt="Surge Protection" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Surge Protection</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Safely diverts high-voltage lightning surges to the ground, preventing equipment damage.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Surge Protection</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Safely diverts high-voltage lightning surges to the ground, preventing equipment damage.</p>
       </div>
 
       <!-- Card - 2 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/lightning_arrester/counter.webp" alt="Strike Counting" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/lightning_arrester/counter.webp" alt="Strike Counting" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Strike Counting</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Accurately records the number of lightning strikes for maintenance and analysis.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Strike Counting</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Accurately records the number of lightning strikes for maintenance and analysis.</p>
       </div>
 
       <!-- Card - 3 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/lightning_arrester/electronic_health.webp" alt="Health Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/lightning_arrester/electronic_health.webp" alt="Health Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Health Testing</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Enables regular testing of arrester performance to ensure reliable protection.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Health Testing</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Enables regular testing of arrester performance to ensure reliable protection.</p>
       </div>
 
       <!-- Card - 4 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/lightning_arrester/data.webp" alt="Real-Time Monitoring" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/lightning_arrester/data.webp" alt="Real-Time Monitoring" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Real-Time Monitoring</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Continuously monitors arrester status and lightning activity in the system.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Real-Time Monitoring</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Continuously monitors arrester status and lightning activity in the system.</p>
       </div>
 
       <!-- Card - 5 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/lightning_arrester/log_data.webp" alt="Data Logging" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/lightning_arrester/log_data.webp" alt="Data Logging" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Data Logging</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Stores event history including surge magnitudes and strike counts for analysis.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Data Logging</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Stores event history including surge magnitudes and strike counts for analysis.</p>
       </div>
 
       <!-- Card - 6 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/lightning_arrester/under_maintenance.webp" alt="Maintenance Alerts" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/lightning_arrester/under_maintenance.webp" alt="Maintenance Alerts" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Maintenance Alerts</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Provides early warnings and alerts when arrester performance drops below standards.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Maintenance Alerts</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Provides early warnings and alerts when arrester performance drops below standards.</p>
       </div>
     </div>
   
@@ -526,20 +539,20 @@
     <!-- Specifications -->
 <section class="px-6 md:px-7 lg:px-12.5 xl:px-20 py-1 md:py-6 text-white mx-auto pb-10 md:pb-12">
   
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12">TECHNICAL SPECIFICATIONS</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12" data-aos="fade-in" data-aos-delay="100">TECHNICAL SPECIFICATIONS</h2>
 
     <!-- Table (visible on md and larger screens) -->
     <div class="hidden md:block rounded-xl shadow-md overflow-hidden">
       <div class="overflow-x-auto">
         <table class="w-full min-w-[600px]">
           <thead class="bg-[#298000] md:text-base lg:text-lg xl:text-xl text-white">
-            <tr>
+            <tr data-aos="fade-in" data-aos-delay="100">
                 <th class="text-left py-4 px-6">FEATURES</th>
                 <th class="text-left py-4 px-6">SCOPE</th>
                 <th class="text-left py-4 px-6">SPECIFICATIONS</th>
             </tr>
             </thead>
-            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg">
+            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg" data-aos="fade-in" data-aos-delay="200">
                 <tr>
                     <td class="py-4 px-6 font-medium">Insulation Testing</td>
                     <td class="py-4 px-6">Power grids and protective devices</td>
@@ -586,87 +599,101 @@
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-          <img src="./images/products/lightning_arrester/test.webp" alt="Insulation Testing" class="w-6 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/lightning_arrester/test.webp" alt="Insulation Testing" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
           
-          <h3 class="font-bold text-base">Insulation Testing</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Insulation Testing</h3>
         </div>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Scope: </span>Power grids and protective devices</p>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Specifications: </span>Evaluates the dielectric strength of lightning arresters to ensure reliability and safety</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Power grids and protective devices</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Evaluates the dielectric strength of lightning arresters to ensure reliability and safety</p>
       </div>
 
       <!-- Repeat for each spec -->
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/lightning_arrester/find.webp" alt="Leakage Current Monitoring" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/lightning_arrester/find.webp" alt="Leakage Current Monitoring" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Leakage Current Monitoring</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Leakage Current Monitoring</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>High-voltage systems</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span>Continuously tracks leakage currents to detect early deterioration of arresters</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">High-voltage systems</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Continuously tracks leakage currents to detect early deterioration of arresters</p>
       </div>
 
        <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/lightning_arrester/logs.webp" alt="Performance Logging" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/lightning_arrester/logs.webp" alt="Performance Logging" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Performance Logging</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Performance Logging</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>Testing and maintenance</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span>Stores detailed test data and performance history for predictive maintenance</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Testing and maintenance</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Stores detailed test data and performance history for predictive maintenance</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/lightning_arrester/high_voltage.webp" alt="High Voltage Generation" class="w-6 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/lightning_arrester/high_voltage.webp" alt="High Voltage Generation" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">High Voltage Generation</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">High Voltage Generation</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Lightning simulation and counter testing</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> High voltage generated through a dedicated high-voltage generator circuit</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Lightning simulation and counter testing</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">High voltage generated through a dedicated high-voltage generator circuit</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/lightning_arrester/recycling.webp" alt="Rechargeable Power Source" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/lightning_arrester/recycling.webp" alt="Rechargeable Power Source" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Rechargeable Power Source</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Rechargeable Power Source</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Portable and compact applications</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Powered by 3.3V rechargeable batteries as input to generator circuit</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Portable and compact applications</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Powered by 3.3V rechargeable batteries as input to generator circuit</p>
       </div>
 
        <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/lightning_arrester/usb_port.webp" alt="Recharge Port" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/lightning_arrester/usb_port.webp" alt="Recharge Port" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Recharge Port</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Recharge Port</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> User-friendly operation</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Integrated charging port for convenient battery recharging</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">User-friendly operation</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Integrated charging port for convenient battery recharging</p>
       </div>
 
         <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/lightning_arrester/controller.webp" alt="Control & Monitoring" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/lightning_arrester/controller.webp" alt="Control & Monitoring" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Control & Monitoring</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Control & Monitoring</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Safety and system reliability</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Control circuit monitors output and triggers high voltage to lightning counter</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Safety and system reliability</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Control circuit monitors output and triggers high voltage to lightning counter</p>
       </div>
 
    

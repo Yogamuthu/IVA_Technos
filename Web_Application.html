@@ -23,12 +23,26 @@
     <script src="./js/tailwindbrowser.js"></script>
 
     <script src="./js/aos.js"></script>
+
+<style>
+    .header {
+  position: fixed;         
+  top: 0;
+  left: 0;
+  width: 100%;           
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(12px);    
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  z-index: 50;
+}
+</style>
+
 </head>
 <body class="bg-black text-white">
 
 
  <!-- Header -->
-  <header class="absolute fixed md:sticky top-0 left-0 w-full bg-black/30 backdrop-blur-md shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">

@@ -22,12 +22,26 @@
 
     <script src="./js/tailwindbrowser.js"></script>
 
+    <script src="./js/aos.js"></script>
+
+<style>
+    .header {
+  position: fixed;         
+  top: 0;
+  left: 0;
+  width: 100%;           
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(12px);    
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  z-index: 50;
+}
+</style>
 
 </head>
 <body class="bg-black text-white">
 
    <!-- Header -->
-  <header class="absolute fixed md:sticky top-0 left-0 w-full bg-black/30 backdrop-blur-md shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
@@ -425,13 +439,13 @@
     <!-- Contact Webpage Starts -->
   
     <section class="mx-auto px-6 md:px-4 lg:px-6 xl:px-12 py-16 mt-[60px] md:mt-0">
-      <h1 class="text-xl md:text-3xl lg:text-3xl xl:text-4xl font-bold mb-8 md:mb-12 lg:mb-12 xl:mb-12 leading-tight">
+      <h1 class="text-xl md:text-3xl lg:text-3xl xl:text-4xl font-bold mb-8 md:mb-12 lg:mb-12 xl:mb-12 leading-tight" data-aos="fade-in" data-aos-delay="100">
         GET IN TOUCH WITH US<br/>FOR MORE INFORMATION
       </h1>
 
       <!-- Social icons -->
-      <p class="mb-3 md:mb-6 lg:mb-6 xl:mb-6 text-base md:text-lg lg:text-lg xl:text-xl font-medium">FOLLOW US ON</p>
-      <div class="flex items-start gap-3 md:gap-6 lg:gap-8 mb-10">
+      <p class="mb-3 md:mb-6 lg:mb-6 xl:mb-6 text-base md:text-lg lg:text-lg xl:text-xl font-medium" data-aos="fade-in" data-aos-delay="200">FOLLOW US ON</p>
+      <div class="flex items-start gap-3 md:gap-6 lg:gap-8 mb-10" data-aos="fade-right" data-aos-delay="300">
         <a href="#"><img src="./images/contact/instagram.webp" class="w-[30px] h-[30px] md:w-[40px] md:h-[40px] lg:w-[40px] lg:h-[40px] xl:w-[50px] xl:h-[50px]" alt="instagram"/></a>
         <a href="#"><img src="./images/contact/linkedin.webp" class="w-[30px] h-[24px] md:w-[40px] md:h-[34px] lg:w-[40px] lg:h-[34px] mt-[4px] xl:w-[50px] xl:h-[44px]" alt="linkedin"/></a>
         <a href="#"><img src="./images/contact/twitter.webp" class="w-[30px] h-[24px] md:w-[40px] md:h-[34px] lg:w-[40px] lg:h-[34px] mt-[4px] xl:w-[50px] xl:h-[44px]" alt="twitter"/></a>
@@ -445,26 +459,26 @@
       <!-- Call Box -->
       <div class="bg-[#1a1a1a] pl-4 pt-4 pb-4 md:pl-8 md:pt-8 md:pb-8 lg:pl-10 lg:pt-9 lg:pb-0 xl:pt-6 xl:pb-4 rounded-xl shadow-lg flex flex-col justify-center md:mt-16">
         <div class="flex flex-col items-start gap-3 mb-6 lg:mb-6 xl:mb-8">
-          <div class="w-7 h-7 md:w-7 md:h-7 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white flex items-center justify-center">            
-            <img src="./images/contact/call.webp" class="w-3 md:w-3 lg:w-3 xl:w-4 h-auto">
+          <div class="w-7 h-7 md:w-7 md:h-7 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white flex items-center justify-center" data-aos="fade-in" data-aos-delay="400">            
+            <img src="./images/contact/call.webp" class="w-3 md:w-3 lg:w-3 xl:w-4 h-auto" data-aos="fade-in" data-aos-delay="500">
           </div>
       
-          <h3 class="font-semibold text-lg md:text-xl lg:text-xl xl:text-2xl">CALL US AT</h3>
+          <h3 class="font-semibold text-lg md:text-xl lg:text-xl xl:text-2xl" data-aos="fade-left" data-aos-delay="600">CALL US AT</h3>
         </div>
-        <p class="text-base md:text-lg lg:text-lg xl:text-xl font-medium">+91 80721 20012</p>
-        <p class="text-base md:text-lg lg:text-lg xl:text-xl font-medium">+91 94864 54922</p>
+        <p class="text-base md:text-lg lg:text-lg xl:text-xl font-medium" data-aos="fade-right" data-aos-delay="700">+91 80721 20012</p>
+        <p class="text-base md:text-lg lg:text-lg xl:text-xl font-medium" data-aos="fade-right" data-aos-delay="700">+91 94864 54922</p>
       </div>
 
       
       <!-- EMAIL Box -->
       <div class="bg-[#1a1a1a] pl-4 pt-4 pb-4 md:pl-8 md:pt-8 md:pb-8 lg:pl-10 lg:pt-9 lg:pb-0 xl:pt-6 xl:pb-4 rounded-xl shadow-lg flex flex-col justify-center md:mt-16">
         <div class="flex flex-col items-start gap-3 mb-6 lg:mb-6 xl:mb-8">
-          <div class="w-7 h-7 md:w-7 md:h-7 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white flex items-center justify-center">
-            <img src="./images/contact/mail.webp" class="w-4 md:w-4 lg:w-4 xl:w-5 h-auto">
+          <div class="w-7 h-7 md:w-7 md:h-7 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white flex items-center justify-center" data-aos="fade-in" data-aos-delay="400">
+            <img src="./images/contact/mail.webp" class="w-4 md:w-4 lg:w-4 xl:w-5 h-auto" data-aos="fade-in" data-aos-delay="500">
           </div>
-          <h3 class="font-semibold text-lg md:text-xl lg:text-xl xl:text-2xl">EMAIL US AT</h3>
+          <h3 class="font-semibold text-lg md:text-xl lg:text-xl xl:text-2xl" data-aos="fade-left" data-aos-delay="600">EMAIL US AT</h3>
         </div>
-        <p class="text-base md:text-lg lg:text-lg xl:text-xl font-medium">contact@<br/>ivatechnos.com</p>
+        <p class="text-base md:text-lg lg:text-lg xl:text-xl font-medium" data-aos="fade-right" data-aos-delay="700">contact@<br/>ivatechnos.com</p>
       </div>
 
       <!-- Map Box -->
@@ -477,14 +491,14 @@
 
         <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent pointer-events-none"></div>
 
-        <div class="absolute left-4 bottom-4 md:left-8 md:bottom-8 lg:left-9 lg:bottom-9 xl:left-10 xl:bottom-10 text-white text-lg md:text-xl lg:text-xl xl:text-2xl font-semibold leading-relaxed shadow-2xl">
+        <div class="absolute left-4 bottom-4 md:left-8 md:bottom-8 lg:left-9 lg:bottom-9 xl:left-10 xl:bottom-10 text-white text-lg md:text-xl lg:text-xl xl:text-2xl font-semibold leading-relaxed shadow-2xl" data-aos="fade-down" data-aos-delay="800">
           IVA Agam, No.78/1A6,Vazhiyampalayam,<br/>Kalapatti Village,<br/>
           Coimbatore - 48.
         </div>
 
         <a href="https://www.google.com/maps/place/Eivaa+Homess+%26+IVA+Technos/@11.0951882,77.0301794,17z/data=!4m14!1m7!3m6!1s0x3ba8f8374704a87d:0x6193918136d5950a!2sIva+Technos!8m2!3d11.0950766!4d77.0322735!16s%2Fg%2F11f06l3b2d!3m5!1s0x3ba8f9b8cc8a838d:0x6a02365e1dbc4d06!8m2!3d11.0951332!4d77.0319835!16s%2Fg%2F11vym55py4?entry=ttu&g_ep=EgoyMDI1MDgzMC4wIKXMDSoASAFQAw%3D%3D" target="_blank"
-          class="w-9 h-9 md:w-9 md:h-9 lg:w-9 lg:h-9 xl:w-10 xl:h-10 rounded-full bg-white absolute right-4 bottom-4 p-3 shadow-lg">     
-          <img src="./images/contact/top-right.webp" class="w-4 md:w-4 lg:w-4 xl:w-5 h-auto">   
+          class="w-9 h-9 md:w-9 md:h-9 lg:w-9 lg:h-9 xl:w-10 xl:h-10 rounded-full bg-white absolute right-4 bottom-4 p-3 shadow-lg" data-aos="fade-in" data-aos-delay="800">     
+          <img src="./images/contact/top-right.webp" class="w-4 md:w-4 lg:w-4 xl:w-5 h-auto" data-aos="fade-in" data-aos-delay="900">   
         </a>
       </div>
     </section> 
@@ -549,9 +563,12 @@
   </div>
 </footer>
 
-
-
-
+<script>
+  AOS.init({
+    duration: 1000, 
+    once: true     
+  });
+</script>
 
 </body>
 </html>

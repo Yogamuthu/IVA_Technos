@@ -24,12 +24,24 @@
 
     <script src="./js/aos.js"></script>
 
+<style>
+    .header {
+  position: fixed;         
+  top: 0;
+  left: 0;
+  width: 100%;           
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(12px);    
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  z-index: 50;
+}
+</style>
 
 </head>
 <body class="bg-black">
 
    <!-- Header -->
-  <header class="absolute fixed md:sticky top-0 left-0 w-full bg-black/30 backdrop-blur-md shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
@@ -429,10 +441,10 @@
     
     <!-- Left Content -->
     <div class="w-full lg:w-1/2 text-center lg:text-left">
-        <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug">
+        <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug" data-aos="fade-in" data-aos-delay="100">
             H200 – WIRELESS OBD DIAGNOSTIC DONGLE
         </h1>
-        <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0">
+        <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0" data-aos="fade-in" data-aos-delay="400">
              The H200 - Wireless OBD Diagnostic Dongle 
             is an advanced tool that connects to a vehicle’s 
             OBD-II port to read DTCs, monitor live data, 
@@ -448,11 +460,11 @@
 
     <!-- Right Image -->
     <div class="w-full lg:w-1/2 flex justify-center">
-      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl">
+      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl" data-aos="fade-in" data-aos-delay="200">
         <div class="h-[120px] md:h-[160px] lg:h-[220px] xl:h-[280px] w-full rounded-lg flex items-center justify-center overflow-hidden">
           <img src="./images/products/wireless_OBD_diagnostic_dongle/wireless_OBD_diagnostic_dongle.webp" 
                alt="H200 - WIRELESS OBD DIAGNOSTIC DONGLE" 
-               class="h-full w-auto object-contain">
+               class="h-full w-auto object-contain" data-aos="fade-in" data-aos-delay="300">
         </div>
       </div>
     </div>
@@ -465,63 +477,63 @@
     <!-- Features -->
 <section class="py-8 md:py-16 px-6 md:px-7 lg:px-12.5 xl:px-20 mx-auto">
 
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12">POWERFUL DIAGNOSTIC FEATURES</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12" data-aos="fade-in" data-aos-delay="500">POWERFUL DIAGNOSTIC FEATURES</h2>
 
     <!-- Responsive Grid -->
     <div class="grid gap-4 md:gap-6 sm:grid-cols-2 lg:grid-cols-3">
       
       <!-- Card - 1 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_OBD_diagnostic_dongle/diagnostic_tool.webp" alt="Engine Diagnostics" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_OBD_diagnostic_dongle/diagnostic_tool.webp" alt="Engine Diagnostics" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Engine Diagnostics</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Reads and analyzes Engine Control Unit (ECU) data to detect faults and optimize performance.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Engine Diagnostics</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Reads and analyzes Engine Control Unit (ECU) data to detect faults and optimize performance.</p>
       </div>
 
       <!-- Card - 2 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_OBD_diagnostic_dongle/mechanical.webp" alt="Transmission Monitoring" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_OBD_diagnostic_dongle/mechanical.webp" alt="Transmission Monitoring" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Transmission Monitoring</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Monitors automatic and manual transmission systems to identify errors and performance issues.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Transmission Monitoring</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Monitors automatic and manual transmission systems to identify errors and performance issues.</p>
       </div>
 
       <!-- Card - 3 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_OBD_diagnostic_dongle/car_battery.webp" alt="Battery & Charging System Analysis" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_OBD_diagnostic_dongle/car_battery.webp" alt="Battery & Charging System Analysis" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Battery & Charging System Analysis</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Checks battery health, alternator output, and charging efficiency for reliable vehicle operation.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Battery & Charging System Analysis</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Checks battery health, alternator output, and charging efficiency for reliable vehicle operation.</p>
       </div>
 
       <!-- Card - 4 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_OBD_diagnostic_dongle/binary.webp" alt="Fault Code Reading & Clearing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_OBD_diagnostic_dongle/binary.webp" alt="Fault Code Reading & Clearing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Fault Code Reading & Clearing</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Reads diagnostic trouble codes (DTCs) and clears them after repairs to maintain vehicle health.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Fault Code Reading & Clearing</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Reads diagnostic trouble codes (DTCs) and clears them after repairs to maintain vehicle health.</p>
       </div>
 
       <!-- Card - 5 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_OBD_diagnostic_dongle/pressure_sensor.webp" alt="Real-Time Sensor Monitoring" class="w-9 md:w-10 lg:w-11 xl:w-12 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_OBD_diagnostic_dongle/pressure_sensor.webp" alt="Real-Time Sensor Monitoring" class="w-9 md:w-10 lg:w-11 xl:w-12 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Real-Time Sensor Monitoring</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Monitors live data from various sensors including temperature, oxygen, and pressure sensors for accurate diagnostics.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Real-Time Sensor Monitoring</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Monitors live data from various sensors including temperature, oxygen, and pressure sensors for accurate diagnostics.</p>
       </div>
 
       <!-- Card - 6 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_OBD_diagnostic_dongle/system.webp" alt="ABS & Airbag System Diagnostics" class="w-7 md:w-8 lg:w-10 xl:w-12 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_OBD_diagnostic_dongle/system.webp" alt="ABS & Airbag System Diagnostics" class="w-7 md:w-8 lg:w-10 xl:w-12 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">ABS & Airbag System Diagnostics</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Tests safety-critical systems like Anti-lock Braking System (ABS) and airbags to ensure proper functionality and compliance.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">ABS & Airbag System Diagnostics</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Tests safety-critical systems like Anti-lock Braking System (ABS) and airbags to ensure proper functionality and compliance.</p>
       </div>
     </div>
   
@@ -532,20 +544,20 @@
     <!-- Specifications -->
 <section class="px-6 md:px-7 lg:px-12.5 xl:px-20 py-1 md:py-6 text-white mx-auto pb-10 md:pb-12">
   
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12">TECHNICAL SPECIFICATIONS</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12" data-aos="fade-in" data-aos-delay="100">TECHNICAL SPECIFICATIONS</h2>
 
     <!-- Table (visible on md and larger screens) -->
     <div class="hidden md:block rounded-xl shadow-md overflow-hidden">
       <div class="overflow-x-auto">
         <table class="w-full min-w-[600px]">
           <thead class="bg-[#298000] md:text-base lg:text-lg xl:text-xl text-white">
-            <tr>
+            <tr data-aos="fade-in" data-aos-delay="100">
                 <th class="text-left py-4 px-6">FEATURES</th>
                 <th class="text-left py-4 px-6">SCOPE</th>
                 <th class="text-left py-4 px-6">SPECIFICATIONS</th>
             </tr>
             </thead>
-            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg">
+            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg" data-aos="fade-in" data-aos-delay="200">
               <tr>
                 <td class="py-4 px-6 font-medium">Wi-Fi & Bluetooth Wireless</td>
                 <td class="py-4 px-6">Seamless connectivity</td>
@@ -602,111 +614,129 @@
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-          <img src="./images/products/wireless_OBD_diagnostic_dongle/wifi.webp" alt="Wi-Fi & Bluetooth Wireless" class="w-7 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_OBD_diagnostic_dongle/wifi.webp" alt="Wi-Fi & Bluetooth Wireless" class="w-7 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
           
-          <h3 class="font-bold text-base">Wi-Fi & Bluetooth Wireless</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Wi-Fi & Bluetooth Wireless</h3>
         </div>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Scope: </span>Seamless connectivity</p>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Specifications: </span>Supports wireless communication for remote diagnostics and updates</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Seamless connectivity</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Supports wireless communication for remote diagnostics and updates</p>
       </div>
 
       <!-- Repeat for each spec -->
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_OBD_diagnostic_dongle/car.webp" alt="CAN & K-Line Communication" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_OBD_diagnostic_dongle/car.webp" alt="CAN & K-Line Communication" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">CAN & K-Line Communication</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">CAN & K-Line Communication</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>Vehicle communication protocols</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span>Enables communication with a wide range of vehicle ECUs</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Vehicle communication protocols</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Enables communication with a wide range of vehicle ECUs</p>
       </div>
 
        <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_OBD_diagnostic_dongle/blend.webp" alt="12V & 24V Vehicle Support" class="w-8 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_OBD_diagnostic_dongle/blend.webp" alt="12V & 24V Vehicle Support" class="w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">12V & 24V Vehicle Support</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">12V & 24V Vehicle Support</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>Compatibility</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span>Designed to work with both passenger and commercial vehicles</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Compatibility</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Designed to work with both passenger and commercial vehicles</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_OBD_diagnostic_dongle/usb_port.webp" alt=".Net J2534 Compatible" class="w-8 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_OBD_diagnostic_dongle/usb_port.webp" alt=".Net J2534 Compatible" class="w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">.Net J2534 Compatible</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">.Net J2534 Compatible</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Standard compliance</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Supports industry-standard J2534 pass-through interface for ECU programming</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Standard compliance</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Supports industry-standard J2534 pass-through interface for ECU programming</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_OBD_diagnostic_dongle/chip.webp" alt="OBD Diagnostics" class="w-7 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_OBD_diagnostic_dongle/chip.webp" alt="OBD Diagnostics" class="w-7 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">OBD Diagnostics</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">OBD Diagnostics</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Vehicle health monitoring</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Performs standard OBD-II diagnostics for fault detection</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Vehicle health monitoring</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Performs standard OBD-II diagnostics for fault detection</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_OBD_diagnostic_dongle/ecu.webp" alt="ECU Flashing" class="w-10 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_OBD_diagnostic_dongle/ecu.webp" alt="ECU Flashing" class="w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">ECU Flashing</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">ECU Flashing</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Software updates</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Enables reprogramming of ECU firmware</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Software updates</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Enables reprogramming of ECU firmware</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_OBD_diagnostic_dongle/calibrate.webp" alt="XCP/CCP ECU Calibration" class="w-6 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_OBD_diagnostic_dongle/calibrate.webp" alt="XCP/CCP ECU Calibration" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">XCP/CCP ECU Calibration</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">XCP/CCP ECU Calibration</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Calibration tasks</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Supports real-time ECU calibration for automotive development</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Calibration tasks</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Supports real-time ECU calibration for automotive development</p>
       </div>
 
        <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_OBD_diagnostic_dongle/cloud.webp" alt="OTA Firmware Update" class="w-10 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_OBD_diagnostic_dongle/cloud.webp" alt="OTA Firmware Update" class="w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">OTA Firmware Update</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">OTA Firmware Update</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Remote maintenance</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Allows Over-The-Air (OTA) updates for continuous improvement</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Remote maintenance</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Allows Over-The-Air (OTA) updates for continuous improvement</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_OBD_diagnostic_dongle/log_data.webp" alt="CAN Data Logger" class="w-6 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_OBD_diagnostic_dongle/log_data.webp" alt="CAN Data Logger" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">CAN Data Logger</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">CAN Data Logger</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Data recording</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Captures and stores Controller Area Network (CAN) bus data for analysis</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Data recording</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Captures and stores Controller Area Network (CAN) bus data for analysis</p>
       </div>
    
     </div>

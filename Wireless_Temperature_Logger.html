@@ -24,11 +24,24 @@
 
     <script src="./js/aos.js"></script>
 
+<style>
+    .header {
+  position: fixed;         
+  top: 0;
+  left: 0;
+  width: 100%;           
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(12px);    
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  z-index: 50;
+}
+</style>
+
 </head>
 <body class="bg-black">
 
    <!-- Header -->
-  <header class="absolute fixed md:sticky top-0 left-0 w-full bg-black/30 backdrop-blur-md shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
@@ -426,10 +439,10 @@
     
     <!-- Left Content -->
     <div class="w-full lg:w-1/2 text-center lg:text-left">
-      <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug">
+      <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug" data-aos="fade-in" data-aos-delay="100">
             WIRELESS TEMPERATURE LOGGER 
       </h1>
-      <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0">
+      <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0" data-aos="fade-in" data-aos-delay="400">
         A Wireless Temperature Logger is an electronic device used to measure, 
         record, and transmit temperature data over 
         a wireless communication system (such as Wi-Fi, Bluetooth, or LoRa). 
@@ -440,11 +453,11 @@
 
     <!-- Right Image -->
     <div class="w-full lg:w-1/2 flex justify-center">
-      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl">
+      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl" data-aos="fade-in" data-aos-delay="200">
         <div class="h-[120px] md:h-[160px] lg:h-[220px] xl:h-[280px] w-full rounded-lg flex items-center justify-center overflow-hidden">
           <img src="./images/products/wireless_temperature_logger/wireless_temperature_logger.webp" 
                alt="WIRELESS TEMPERATURE LOGGER" 
-               class="h-full w-auto object-contain">
+               class="h-full w-auto object-contain" data-aos="fade-in" data-aos-delay="300">
         </div>
       </div>
     </div>
@@ -457,63 +470,63 @@
     <!-- Features -->
 <section class="py-8 md:py-16 px-6 md:px-7 lg:px-12.5 xl:px-20 mx-auto">
 
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12">POWERFUL DIAGNOSTIC FEATURES</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12" data-aos="fade-in" data-aos-delay="500">POWERFUL DIAGNOSTIC FEATURES</h2>
 
     <!-- Responsive Grid -->
     <div class="grid gap-4 md:gap-6 sm:grid-cols-2 lg:grid-cols-3">
       
       <!-- Card - 1 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_temperature_logger/dashboard.webp" alt="Real-Time Monitoring" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_temperature_logger/dashboard.webp" alt="Real-Time Monitoring" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Real-Time Monitoring</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Continuously track temperature changes with instant wireless updates.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Real-Time Monitoring</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Continuously track temperature changes with instant wireless updates.</p>
       </div>
 
       <!-- Card - 2 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_temperature_logger/sensor.webp" alt="Multi-Sensor Support" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_temperature_logger/sensor.webp" alt="Multi-Sensor Support" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Multi-Sensor Support</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Connect multiple probes for monitoring different zones or environments.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Multi-Sensor Support</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Connect multiple probes for monitoring different zones or environments.</p>
       </div>
 
       <!-- Card - 3 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_temperature_logger/notification.webp" alt="Alert Notifications" class="w-6 md:w-6 lg:w-7 xl:w-8 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_temperature_logger/notification.webp" alt="Alert Notifications" class="w-6 md:w-6 lg:w-7 xl:w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Alert Notifications</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Instant SMS, email, or app alerts when temperature exceeds set thresholds.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Alert Notifications</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Instant SMS, email, or app alerts when temperature exceeds set thresholds.</p>
       </div>
 
       <!-- Card - 4 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_temperature_logger/signal.webp" alt="Wireless Data Transmission" class="w-6 md:w-6 lg:w-7 xl:w-8 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_temperature_logger/signal.webp" alt="Wireless Data Transmission" class="w-6 md:w-6 lg:w-7 xl:w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Wireless Data Transmission</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Seamless transfer of logged data via Wi-Fi, Bluetooth, or LoRa connectivity.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Wireless Data Transmission</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Seamless transfer of logged data via Wi-Fi, Bluetooth, or LoRa connectivity.</p>
       </div>
 
       <!-- Card - 5 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_temperature_logger/statistics_report.webp" alt="Data Logging & Analysis" class="w-8 md:w-9 lg:w-10 xl:w-11 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_temperature_logger/statistics_report.webp" alt="Data Logging & Analysis" class="w-8 md:w-9 lg:w-10 xl:w-11 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Data Logging & Analysis</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Automatically record and store temperature history for audits and compliance.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Data Logging & Analysis</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Automatically record and store temperature history for audits and compliance.</p>
       </div>
 
       <!-- Card - 6 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/wireless_temperature_logger/weather_app.webp" alt="Cloud & App Integration" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_temperature_logger/weather_app.webp" alt="Cloud & App Integration" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Cloud & App Integration</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Access temperature data remotely through mobile apps or cloud dashboards.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Cloud & App Integration</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Access temperature data remotely through mobile apps or cloud dashboards.</p>
       </div>
     </div>
   
@@ -524,20 +537,20 @@
     <!-- Specifications -->
 <section class="px-6 md:px-7 lg:px-12.5 xl:px-20 py-1 md:py-6 text-white mx-auto pb-10 md:pb-12">
   
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12">TECHNICAL SPECIFICATIONS</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12" data-aos="fade-in" data-aos-delay="100">TECHNICAL SPECIFICATIONS</h2>
 
     <!-- Table (visible on md and larger screens) -->
     <div class="hidden md:block rounded-xl shadow-md overflow-hidden">
       <div class="overflow-x-auto">
         <table class="w-full min-w-[600px]">
           <thead class="bg-[#298000] md:text-base lg:text-lg xl:text-xl text-white">
-            <tr>
+            <tr data-aos="fade-in" data-aos-delay="100">
                 <th class="text-left py-4 px-6">FEATURES</th>
                 <th class="text-left py-4 px-6">SCOPE</th>
                 <th class="text-left py-4 px-6">SPECIFICATIONS</th>
             </tr>
             </thead>
-            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg">
+            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg" data-aos="fade-in" data-aos-delay="200">
              <tr>
                 <td class="py-4 px-6 font-medium">Live Temperature Logging</td>
                 <td class="py-4 px-6">Industrial and laboratory monitoring</td>
@@ -574,63 +587,73 @@
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-          <img src="./images/products/wireless_temperature_logger/celsius.webp" alt="Live Temperature Logging" class="w-6 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/wireless_temperature_logger/celsius.webp" alt="Live Temperature Logging" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
           
-          <h3 class="font-bold text-base">Live Temperature Logging</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Live Temperature Logging</h3>
         </div>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Scope: </span>Industrial and laboratory monitoring</p>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Specifications: </span>Windows application displays real-time temperature log</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Industrial and laboratory monitoring</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Windows application displays real-time temperature log</p>
       </div>
 
       <!-- Repeat for each spec -->
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_temperature_logger/wifi_router.webp" alt="Wireless Communication" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_temperature_logger/wifi_router.webp" alt="Wireless Communication" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Wireless Communication</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Wireless Communication</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>Remote monitoring up to 100 meters</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span>Wi-Fi based communication for seamless connectivity</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Remote monitoring up to 100 meters</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Wi-Fi based communication for seamless connectivity</p>
       </div>
 
        <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_temperature_logger/measure.webp" alt="Multi-Sensor Measurement" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_temperature_logger/measure.webp" alt="Multi-Sensor Measurement" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Multi-Sensor Measurement</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Multi-Sensor Measurement</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>Simultaneous multi-point data collection</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span>Supports up to 4 K-Type thermocouple sensors</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Simultaneous multi-point data collection</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Supports up to 4 K-Type thermocouple sensors</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_temperature_logger/renewable_energy.webp" alt="Wide Power Compatibility" class="w-6 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_temperature_logger/renewable_energy.webp" alt="Wide Power Compatibility" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Wide Power Compatibility</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Wide Power Compatibility</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Industrial environments</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Operates on 8V – 24V DC supply</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Industrial environments</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Operates on 8V – 24V DC supply</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/wireless_temperature_logger/productivity.webp" alt="Graphical Data Representation" class="w-6 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/wireless_temperature_logger/productivity.webp" alt="Graphical Data Representation" class="w-6 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Graphical Data Representation</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Graphical Data Representation</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Analysis & reporting</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Displays Temperature vs Time graph in application</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Analysis & reporting</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Displays Temperature vs Time graph in application</p>
       </div>
 
    

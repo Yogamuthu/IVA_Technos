@@ -23,13 +23,26 @@
 
     <script src="./js/tailwindbrowser.js"></script>
 
-   
+    <script src="./js/aos.js"></script>
+
+<style>
+    .header {
+  position: fixed;         
+  top: 0;
+  left: 0;
+  width: 100%;           
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(12px);    
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  z-index: 50;
+}
+</style>
 
 </head>
 <body class="bg-black">
 
   <!-- Header -->
-  <header class="absolute fixed md:sticky top-0 left-0 w-full bg-black/30 backdrop-blur-md shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
@@ -430,17 +443,17 @@
     <div class="mx-auto grid md:grid-cols-2 gap-6 md:gap-12">
         <!-- LEFT SECTION -->
         <div class="lg:mx-[-20px] mx-auto md:w-80 lg:w-120 fade-in-up relative items-start justify-start text-start">
-            <img src="./images/aboutus/diamondstar.webp" alt="diamondstar" class="w-6 md:w-10 lg:w-20 h-auto">
-            <h2 class="text-xl md:text-2xl lg:text-4xl font-bold text-white leading-snug mt-4">
+            <img src="./images/aboutus/diamondstar.webp" alt="diamondstar" class="w-6 md:w-10 lg:w-20 h-auto" data-aos="fade-in" data-aos-delay="100">
+            <h2 class="text-xl md:text-2xl lg:text-4xl font-bold text-white leading-snug mt-4" data-aos="fade-in" data-aos-delay="200">
                 WE CREATE EMOTIONAL,<br>
                 MEANINGFUL & INNOVATIVE<br>
                 DIGITAL EXPERIENCES
-            <span class="absolute mt-8 ml-4"><img src="./images/aboutus/diamondstar.webp" alt="diamondstar" class="w-4 md:w-7 lg:w-15 h-auto"></span>
-            <span class="absolute mt-6 ml-7 md:mt-4 md:ml-9 lg:mt-4 lg:ml-14 xl:mt-2 xl:ml-14"><img src="./images/aboutus/diamondstar.webp" alt="diamondstar" class="w-3 md:w-5 lg:w-8 xl:w-10 h-auto"></span>
+            <span class="absolute mt-8 ml-4"><img src="./images/aboutus/diamondstar.webp" alt="diamondstar" class="w-4 md:w-7 lg:w-15 h-auto" data-aos="fade-in" data-aos-delay="300"></span>
+            <span class="absolute mt-6 ml-7 md:mt-4 md:ml-9 lg:mt-4 lg:ml-14 xl:mt-2 xl:ml-14"><img src="./images/aboutus/diamondstar.webp" alt="diamondstar" class="w-3 md:w-5 lg:w-8 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="400"></span>
           </h2>
             
             
-            <p class="mt-10 md:mt-15 text-gray-400 text-base md:text-lg lg:text-xl text-justify">
+            <p class="mt-10 md:mt-15 text-gray-400 text-base md:text-lg lg:text-xl text-justify" data-aos="fade-in" data-aos-delay="500">
                 Iva Technos was formed in 2016 by group of experts with Passion 
                 for technology & proven experience in Automotive domain.
             </p>
@@ -452,7 +465,7 @@
         <!-- Row 1 -->
         <div class="grid-img rounded-tl-2xl bg-cover bg-center border-2 border-black" style="background-position:0% 0%;"></div>
         <div class="flex items-center justify-center">
-          <span><img src="./images//aboutus/star.webp" class="w-[105px] md:w-[130px] lg:w-[190px] xl:w-[190px] h-auto"></span>
+          <span><img src="./images//aboutus/star.webp" class="w-[105px] md:w-[130px] lg:w-[190px] xl:w-[190px] h-auto" data-aos="fade-in" data-aos-delay="100"></span>
         </div>
         <div class="grid-img rounded-bl-2xl bg-cover bg-center border-2 border-black" style="background-position:100% 0%;"></div>
 
@@ -461,7 +474,7 @@
         <div class="grid-img rounded-tr-2xl bg-cover bg-center border-2 border-black"  style="background-position:50% 50%;">
           
         </div>
-        <div class="flex items-center justify-center">
+        <div class="flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
             <div class="w-18 h-18 md:w-24 md:h-24 lg:w-34 lg:h-34 xl:w-34 xl:h-34 rounded-full bg-[#3D3D3D] flex items-center justify-center">
             <div class="w-12 h-12 md:w-12 md:h-12 lg:w-22 lg:h-22 xl:w-22 xl:h-22 rounded-full bg-[#1f6300]"></div>
           </div>
@@ -478,13 +491,13 @@
 
      <div class="mt-8 md:mt-10 lg:mt-12 md:w-140 lg:w-200 mx-auto lg:mx-auto bg-white rounded-2xl p-2 flex items-center justify-around border-2 border-black">
                 <div class="text-center">
-                    <p class="text-base md:text-lg lg:text-xl font-extrabold text-[#298000]">45+</p>
-                    <p class="text-base md:text-lg lg:text-xl text-black font-semibold">Engineers</p>
+                    <p class="text-base md:text-lg lg:text-xl font-extrabold text-[#298000]" data-aos="fade-in" data-aos-delay="100">45+</p>
+                    <p class="text-base md:text-lg lg:text-xl text-black font-semibold" data-aos="fade-right" data-aos-delay="100">Engineers</p>
                 </div>
-                <div class="h-12 w-0.5 bg-black"></div>
+                <div class="h-12 w-0.5 bg-black" data-aos="fade-down" data-aos-delay="100"></div>
                 <div class="text-center">
-                    <p class="text-base md:text-lg lg:text-xl font-extrabold text-[#298000]">03+</p>
-                    <p class="text-base md:text-lg lg:text-xl text-black font-semibold">Locations</p>
+                    <p class="text-base md:text-lg lg:text-xl font-extrabold text-[#298000]" data-aos="fade-in" data-aos-delay="100">03+</p>
+                    <p class="text-base md:text-lg lg:text-xl text-black font-semibold" data-aos="fade-left" data-aos-delay="100">Locations</p>
                 </div>
             </div>
 </section>
@@ -503,10 +516,10 @@
     
     <!-- MISSION -->
     <div class="bg-[#1A1A1A] rounded-2xl p-6 md:p-8 shadow-lg md:mb-[-10px]">
-      <h3 class="inline-block bg-[#6B6B6B] text-white px-8 py-2 rounded-full text-base md:text-lg lg:text-xl font-semibold mb-4">
+      <h3 class="inline-block bg-[#6B6B6B] text-white px-8 py-2 rounded-full text-base md:text-lg lg:text-xl font-semibold mb-4" data-aos="fade-in" data-aos-delay="100">
         OUR MISSION
       </h3>
-      <ul class="space-y-3 text-white">
+      <ul class="space-y-3 text-white" data-aos="fade-in" data-aos-delay="200">
         <li class="flex items-start gap-2 text-sm md:text-base lg:text-lg"><img src="./images/aboutus/check_mark.webp" alt="check_mark" class="w-5 h-auto mt-2">Enable our customers to maximize their value in<br/>Products & Services we offer.</li>
         <li class="flex items-start gap-2 text-sm md:text-base lg:text-lg"><img src="./images/aboutus/check_mark.webp" alt="check_mark" class="w-5 h-auto mt-2">Becoming a strategic partner with our customers.</li>
         <li class="flex items-start gap-2 text-sm md:text-base lg:text-lg"><img src="./images/aboutus/check_mark.webp" alt="check_mark" class="w-5 h-auto mt-2">Be the Business transformation enabler for our customer with a solution-centric mindset.</li>
@@ -517,10 +530,10 @@
     <div class="bg-[#6B6B6B] rounded-2xl p-6 md:p-8 shadow-lg bg-cover bg-center md:row-span-2" 
          style="background-image:url('./images/aboutus/values.webp');">
         <div class="md:mt-28 md:pt-14 lg:mt-28 lg:pt-28">
-      <h3 class="inline-block bg-white text-green-700 px-8 py-2 rounded-full text-base md:text-lg lg:text-xl font-bold mb-4">
+      <h3 class="inline-block bg-white text-green-700 px-8 py-2 rounded-full text-base md:text-lg lg:text-xl font-bold mb-4" data-aos="fade-in" data-aos-delay="100">
         OUR VALUES
       </h3>
-      <ul class="space-y-3 text-white">
+      <ul class="space-y-3 text-white" data-aos="fade-in" data-aos-delay="200"> 
         <li class="flex items-start gap-2 text-sm md:text-base lg:text-lg"><img src="./images/aboutus/check_mark.webp" alt="check_mark" class="w-5 h-auto mt-2"><p><span class="font-bold">Customer experience:</span> We put customer first in our action to bring positive experience.</p></li>
         <li class="flex items-start gap-2 text-sm md:text-base lg:text-lg"><img src="./images/aboutus/check_mark.webp" alt="check_mark" class="w-5 h-auto mt-2"><p><span class="font-bold">Fairness:</span> We exhibit fairness in our relationship – Treat everyone equally.</p></li>
         <li class="flex items-start gap-2 text-sm md:text-base lg:text-lg"><img src="./images/aboutus/check_mark.webp" alt="check_mark" class="w-5 h-auto mt-2"><p><span class="font-bold">Transparency:</span> We communicate with honesty and respect.</p></li>
@@ -532,10 +545,10 @@
 
     <!-- VISION -->
     <div class="bg-[#1A1A1A] rounded-2xl p-6 md:pl-8 md:pt-20 shadow-lg">
-      <h3 class="inline-block bg-[#6B6B6B] text-white px-8 py-2 rounded-full text-base md:text-lg lg:text-xl font-semibold mb-4">
+      <h3 class="inline-block bg-[#6B6B6B] text-white px-8 py-2 rounded-full text-base md:text-lg lg:text-xl font-semibold mb-4" data-aos="fade-in" data-aos-delay="100">
         OUR VISION
       </h3>
-      <ul class="space-y-3 text-white">
+      <ul class="space-y-3 text-white" data-aos="fade-in" data-aos-delay="200">
         <li class="flex items-start gap-2 text-sm md:text-base lg:text-lg"><img src="./images/aboutus/check_mark.webp" alt="check_mark" class="w-5 h-auto mt-2">To be the company offering Technological advancements and creating a positive impact in people's life.</li>
       </ul>
     </div>
@@ -551,12 +564,12 @@
     <div class="grid md:grid-cols-2 gap-5 md:gap-10 items-center">
          <!-- Left Image -->
       <div class="rounded-2xl overflow-hidden">
-        <img src="./images/aboutus/goal_man.webp" alt="Goal Achievement" class="w-full h-full object-cover">
+        <img src="./images/aboutus/goal_man.webp" alt="Goal Achievement" class="w-full h-full object-cover" data-aos="fade-in" data-aos-delay="100">
       </div>
 
         <!-- Right Text -->
       <div class="flex items-center">
-        <h2 class="lg:w-120 text-xl md:text-2xl lg:text-4xl font-bold leading-snug">
+        <h2 class="lg:w-120 text-xl md:text-2xl lg:text-4xl font-bold leading-snug" data-aos="fade-in" data-aos-delay="200">
           WE’RE HERE TO HELP YOU ACHIEVE YOUR GOALS
         </h2>
       </div>
@@ -567,12 +580,12 @@
          <!-- Card 1 -->
       <div class="bg-[#1A1A1A] rounded-xl p-6 text-center md:text-start shadow-lg">
         <div class="flex justify-center mb-4">
-          <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
-            <span><img src="./images/aboutus/setting.webp" alt="commitment" class="w-8 h-auto"></span>
+          <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <span><img src="./images/aboutus/setting.webp" alt="commitment" class="w-8 h-auto" data-aos="fade-in" data-aos-delay="200"></span>
           </div>
         </div>
-        <h3 class="text-base md:text-lg lg:text-xl font-bold mb-2">COMMITMENT</h3>
-        <p class="text-sm md:text-base lg:text-lg">
+        <h3 class="text-base md:text-lg lg:text-xl font-bold mb-2" data-aos="fade-left" data-aos-delay="300">COMMITMENT</h3>
+        <p class="text-sm md:text-base lg:text-lg text-justify" data-aos="fade-right" data-aos-delay="400">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
         </p>
       </div>
@@ -580,12 +593,12 @@
        <!-- Card 2 -->
       <div class="bg-[#1A1A1A] rounded-xl p-6 text-center md:text-start shadow-lg">
         <div class="flex justify-center mb-4">
-          <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
-            <span class="text-green-600 text-2xl"><img src="./images/aboutus/justice_scale.webp" alt="justice_scale" class="w-8 h-auto"></span>
+          <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <span class="text-green-600 text-2xl"><img src="./images/aboutus/justice_scale.webp" alt="justice_scale" class="w-8 h-auto" data-aos="fade-in" data-aos-delay="200"></span>
           </div>
         </div>
-        <h3 class="text-base md:text-lg lg:text-xl font-bold mb-2">HONESTY</h3>
-        <p class="text-sm md:text-base lg:text-lg">
+        <h3 class="text-base md:text-lg lg:text-xl font-bold mb-2" data-aos="fade-left" data-aos-delay="300">HONESTY</h3>
+        <p class="text-sm md:text-base lg:text-lg text-justify" data-aos="fade-right" data-aos-delay="400">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
         </p>
       </div>
@@ -593,12 +606,12 @@
       <!-- Card 3 -->
       <div class="bg-[#1A1A1A] rounded-xl p-6 text-center md:text-start shadow-lg">
         <div class="flex justify-center mb-4">
-          <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
-            <span class="text-green-600 text-2xl"><img src="./images/aboutus/growth_graph.webp" alt="growth_graph" class="w-8 h-auto"></span>
+          <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <span class="text-green-600 text-2xl"><img src="./images/aboutus/growth_graph.webp" alt="growth_graph" class="w-8 h-auto" data-aos="fade-in" data-aos-delay="200"></span>
           </div>
         </div>
-        <h3 class="text-base md:text-lg lg:text-xl font-bold mb-2">GROWTH</h3>
-        <p class="text-sm md:text-base lg:text-lg">
+        <h3 class="text-base md:text-lg lg:text-xl font-bold mb-2" data-aos="fade-left" data-aos-delay="300">GROWTH</h3>
+        <p class="text-sm md:text-base lg:text-lg text-justify" data-aos="fade-right" data-aos-delay="400">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
         </p>
       </div>
@@ -607,7 +620,7 @@
 
    <!-- Team Section -->
   <section class="mx-auto px-8 py-6 md:px-10 md:py-8 lg:px-10 lg:py-16 xl:px-20 xl:py-16 text-white">
-    <h2 class="text-xl md:text-2xl lg:text-3xl font-bold mb-10">MEET OUR PROFESSIONAL TEAM</h2>
+    <h2 class="text-xl md:text-2xl lg:text-3xl font-bold mb-10" data-aos="fade-in" data-aos-delay="100">MEET OUR PROFESSIONAL TEAM</h2>
 
     <!-- Team Grid -->
     <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-3">
@@ -683,8 +696,8 @@
   <section class="bg-[#1A1A1A] mx-auto py-8 md:mt-8 lg:py-16 text-white">
     <div class="mx-auto text-center">
       <!-- Title -->
-       <h2 class="text-xl md:text-2xl lg:text-3xl font-bold mb-4">OUR CLIENTS</h2>
-      <p class="text-base md:text-lg lg:text-xl max-w-2xl mx-auto mb-5 md:mb-5 lg:mb-10">
+       <h2 class="text-xl md:text-2xl lg:text-3xl font-bold mb-4" data-aos="fade-in" data-aos-delay="100">OUR CLIENTS</h2>
+      <p class="text-base md:text-lg lg:text-xl max-w-2xl mx-auto mb-5 md:mb-5 lg:mb-10" data-aos="fade-left" data-aos-delay="100">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod 
         tempor incididunt ut labore et dolore magna aliqua.
       </p>
@@ -764,8 +777,8 @@
     
     <!-- Heading -->
     <div class="flex justify-between items-center mb-6 md:mb-6 lg:mb-12">
-      <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold">GALLERY</h2>
-      <div class="flex space-x-3">
+      <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold" data-aos="fade-in" data-aos-delay="100">GALLERY</h2>
+      <div class="flex space-x-3" data-aos="fade-in" data-aos-delay="200">
         <button id="prevBtn" aria-label="Previous" class="w-7 h-7 md:w-7 md:h-7 lg:w-8 lg:h-8 xl:w-9 xl:h-9 rounded-full bg-gray-300 text-black flex items-center justify-center border border-black shadow-sm">
           <img class="object-cover h-3 md:h-3 lg:h-4 xl:h-5" src="./images/aboutus/back.webp" alt="back"/>
         </button>
@@ -776,12 +789,12 @@
     </div>
 
     <!-- Gallery Wrapper -->
-    <div id="galleryWrapper" class="grid grid-cols-1 md:grid-cols-3 gap-6 transition-all duration-500">
+    <div id="galleryWrapper" class="grid grid-cols-1 md:grid-cols-3 gap-6 transition-all duration-500" data-aos="fade-in" data-aos-delay="300">
       <!-- Images will load dynamically -->
     </div>
 
     <!-- Bottom Dots -->
-    <div id="indicatorWrapper" class="flex justify-center gap-3 mt-8"></div>
+    <div id="indicatorWrapper" class="flex justify-center gap-3 mt-8" data-aos="fade-in" data-aos-delay="400"></div>
   </section>
 
  
@@ -918,7 +931,12 @@
     });
   </script>
 
-
+<script>
+  AOS.init({
+    duration: 1000, 
+    once: true     
+  });
+</script>
 
 </body>
 </html>

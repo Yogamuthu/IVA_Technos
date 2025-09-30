@@ -23,11 +23,24 @@
     <script src="./js/tailwindbrowser.js"></script>
 
     <script src="./js/aos.js"></script>
+
+<style>
+    .header {
+  position: fixed;         
+  top: 0;
+  left: 0;
+  width: 100%;           
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(12px);    
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  z-index: 50;
+}
+</style>
 </head>
 <body class="bg-black">
 
   <!-- Header -->
-  <header class="absolute fixed md:sticky top-0 left-0 w-full bg-black/30 backdrop-blur-md shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
@@ -581,9 +594,9 @@
           <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Real-Time Monitoring</h3>
         </div>
           <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
-          <p data-aos="fade-left" data-aos-delay="500">All compressor models</p>
+          <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">All compressor models</p>
           <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
-          <p data-aos="fade-left" data-aos-delay="500">Tracks pressure,temperature,and motor performance in real time</p>
+          <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Tracks pressure,temperature,and motor performance in real time</p>
       </div>
 
       <!-- Repeat for each spec -->
@@ -596,9 +609,9 @@
           <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Automatic Load Control</h3>
         </div>
           <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
-          <p data-aos="fade-left" data-aos-delay="500">Supported compressor systems</p>
+          <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Supported compressor systems</p>
           <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p> 
-          <p data-aos="fade-left" data-aos-delay="500">Manages load/unload cycles to improve efficiency and reduce wear</p>
+          <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Manages load/unload cycles to improve efficiency and reduce wear</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
@@ -610,9 +623,9 @@
           <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Error & Alarm Management</h3>
         </div>
           <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
-          <p data-aos="fade-left" data-aos-delay="500">Read/Write access</p>
+          <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Read/Write access</p>
           <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p> 
-          <p data-aos="fade-left" data-aos-delay="500">Logs and displays faults with alerts for temperature, oil, and pressure issues</p>
+          <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Logs and displays faults with alerts for temperature, oil, and pressure issues</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
@@ -624,9 +637,9 @@
           <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Data Logging & Reporting</h3>
         </div>
         <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
-        <p data-aos="fade-left" data-aos-delay="500">Operational history</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Operational history</p>
         <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p> 
-        <p data-aos="fade-left" data-aos-delay="500">Stores usage trends, fault history, and energy consumption reports</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Stores usage trends, fault history, and energy consumption reports</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
@@ -638,9 +651,9 @@
           <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">System Protection</h3>
         </div>
         <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
-        <p data-aos="fade-left" data-aos-delay="500">Integrated safety systems</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Integrated safety systems</p>
         <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p> 
-        <p data-aos="fade-left" data-aos-delay="500">Overload, voltage fluctuation, and overheating protection</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Overload, voltage fluctuation, and overheating protection</p>
       </div>
     </div>
   

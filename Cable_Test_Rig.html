@@ -24,11 +24,24 @@
 
     <script src="./js/aos.js"></script>
 
+<style>
+    .header {
+  position: fixed;         
+  top: 0;
+  left: 0;
+  width: 100%;           
+  background: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(12px);    
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  z-index: 50;
+}
+</style>
+
 </head>
 <body class="bg-black">
 
    <!-- Header -->
-  <header class="absolute fixed md:sticky top-0 left-0 w-full bg-black/30 backdrop-blur-md shadow-md z-50">
+  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
@@ -429,10 +442,10 @@
     
     <!-- Left Content -->
     <div class="w-full lg:w-1/2 text-center lg:text-left">
-        <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug">
+        <h1 class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-4 leading-snug" data-aos="fade-in" data-aos-delay="100">
             CABLE TEST RIG
         </h1>
-        <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0">
+        <p class="text-sm md:text-base lg:text-lg xl:text-xl mb-6 text-justify max-w-xl mx-auto lg:mx-0" data-aos="fade-in" data-aos-delay="400">
              A Cable Test Rig is a specialized setup designed 
             to evaluate the electrical, mechanical, and thermal performance 
             of cables under controlled conditions. It can test up 
@@ -446,11 +459,11 @@
 
     <!-- Right Image -->
     <div class="w-full lg:w-1/2 flex justify-center">
-      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl">
+      <div class="bg-white p-3 md:p-4 rounded-2xl shadow-2xl" data-aos="fade-in" data-aos-delay="200">
         <div class="h-[120px] md:h-[160px] lg:h-[220px] xl:h-[280px] w-full rounded-lg flex items-center justify-center overflow-hidden">
           <img src="./images/products/cable_test_rig/cable_test_rig.webp" 
                alt="CABLE TEST RIG" 
-               class="h-full w-auto object-contain">
+               class="h-full w-auto object-contain" data-aos="fade-in" data-aos-delay="300">
         </div>
       </div>
     </div>
@@ -463,63 +476,63 @@
     <!-- Features -->
 <section class="py-8 md:py-16 px-6 md:px-7 lg:px-12.5 xl:px-20 mx-auto">
 
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12">POWERFUL DIAGNOSTIC FEATURES</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center text-white mb-6 md:mb-8 lg:mb-10 xl:mb-12" data-aos="fade-in" data-aos-delay="500">POWERFUL DIAGNOSTIC FEATURES</h2>
 
     <!-- Responsive Grid -->
     <div class="grid gap-4 md:gap-6 sm:grid-cols-2 lg:grid-cols-3">
       
       <!-- Card - 1 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/cable_test_rig/high_voltage.webp" alt="High Voltage Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/cable_test_rig/high_voltage.webp" alt="High Voltage Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">High Voltage Testing</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Evaluate insulation strength and dielectric performance of cables under high voltage conditions.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">High Voltage Testing</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Evaluate insulation strength and dielectric performance of cables under high voltage conditions.</p>
       </div>
 
       <!-- Card - 2 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/cable_test_rig/resistance.webp" alt="Continuity & Resistance Checks" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/cable_test_rig/resistance.webp" alt="Continuity & Resistance Checks" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Continuity & Resistance Checks</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Verify conductor continuity and measure resistance to ensure proper electrical connectivity.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Continuity & Resistance Checks</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Verify conductor continuity and measure resistance to ensure proper electrical connectivity.</p>
       </div>
 
       <!-- Card - 3 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/cable_test_rig/thermodynamics.webp" alt="Thermal Load Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/cable_test_rig/thermodynamics.webp" alt="Thermal Load Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Thermal Load Testing</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Simulate high current conditions to assess cable heating and thermal endurance.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Thermal Load Testing</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Simulate high current conditions to assess cable heating and thermal endurance.</p>
       </div>
 
       <!-- Card - 4 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/cable_test_rig/twist.webp" alt="Mechanical Stress Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/cable_test_rig/twist.webp" alt="Mechanical Stress Testing" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Mechanical Stress Testing</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Check cable durability under bending, twisting, and tensile loads to prevent mechanical failure.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Mechanical Stress Testing</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Check cable durability under bending, twisting, and tensile loads to prevent mechanical failure.</p>
       </div>
 
       <!-- Card - 5 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/cable_test_rig/insulation.webp" alt="Insulation Resistance Analysis" class="w-8 md:w-9 lg:w-11 xl:w-12 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/cable_test_rig/insulation.webp" alt="Insulation Resistance Analysis" class="w-8 md:w-9 lg:w-11 xl:w-12 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Insulation Resistance Analysis</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Measure insulation resistance to detect degradation or potential short circuits in cables.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Insulation Resistance Analysis</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Measure insulation resistance to detect degradation or potential short circuits in cables.</p>
       </div>
 
       <!-- Card - 6 -->
       <div class="bg-[#1A1A1A] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(41,128,0,0.4)]">
-        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4">
-          <img src="./images/products/cable_test_rig/report.webp" alt="Data Logging & Reporting" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto">
+        <div class="w-9 h-9 md:w-10 md:h-10 lg:w-12 lg:h-12 xl:w-14 xl:h-14 bg-white rounded-xl flex items-center justify-center mb-4" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/cable_test_rig/report.webp" alt="Data Logging & Reporting" class="w-7 md:w-8 lg:w-9 xl:w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
         </div>
-        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2">Data Logging & Reporting</h3>
-        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg">Record all test results and generate detailed performance reports for quality assurance.</p>
+        <h3 class="text-base md:text-base lg:text-lg xl:text-xl text-white font-semibold mb-2" data-aos="fade-left" data-aos-delay="300">Data Logging & Reporting</h3>
+        <p class="text-white text-justify text-sm md:text-sm lg:text-base xl:text-lg" data-aos="fade-up" data-aos-delay="400">Record all test results and generate detailed performance reports for quality assurance.</p>
       </div>
     </div>
   
@@ -530,20 +543,20 @@
     <!-- Specifications -->
 <section class="px-6 md:px-7 lg:px-12.5 xl:px-20 py-1 md:py-6 text-white mx-auto pb-10 md:pb-12">
   
-    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12">TECHNICAL SPECIFICATIONS</h2>
+    <h2 class="text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-center mb-6 md:mb-12" data-aos="fade-in" data-aos-delay="100">TECHNICAL SPECIFICATIONS</h2>
 
     <!-- Table (visible on md and larger screens) -->
     <div class="hidden md:block rounded-xl shadow-md overflow-hidden">
       <div class="overflow-x-auto">
         <table class="w-full min-w-[600px]">
           <thead class="bg-[#298000] md:text-base lg:text-lg xl:text-xl text-white">
-            <tr>
+            <tr data-aos="fade-in" data-aos-delay="100">
                 <th class="text-left py-4 px-6">FEATURES</th>
                 <th class="text-left py-4 px-6">SCOPE</th>
                 <th class="text-left py-4 px-6">SPECIFICATIONS</th>
             </tr>
             </thead>
-            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg">
+            <tbody class="divide-y divide-white/20 md:text-sm lg:text-base xl:text-lg" data-aos="fade-in" data-aos-delay="200">
                <tr>
   <td class="py-4 px-6 font-medium">Cable Test Rig</td>
   <td class="py-4 px-6">Comprehensive Cable Testing</td>
@@ -611,99 +624,115 @@
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-          <img src="./images/products/cable_test_rig/wire.webp" alt="Cable Test Rig" class="w-7 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+          <img src="./images/products/cable_test_rig/wire.webp" alt="Cable Test Rig" class="w-7 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
           
-          <h3 class="font-bold text-base">Cable Test Rig</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Cable Test Rig</h3>
         </div>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Scope: </span>Comprehensive Cable Testing</p>
-        <p class="text-sm text-justify pt-2"><span class="font-semibold text-white">Specifications: </span>Specialized setup designed to evaluate electrical, mechanical, and thermal performance of cables under controlled conditions</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Comprehensive Cable Testing</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Specialized setup designed to evaluate electrical, mechanical, and thermal performance of cables under controlled conditions</p>
       </div>
 
       <!-- Repeat for each spec -->
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/cable_test_rig/fiber.webp" alt="Bulk Cable Testing" class="w-8 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/cable_test_rig/fiber.webp" alt="Bulk Cable Testing" class="w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Bulk Cable Testing</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Bulk Cable Testing</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>High Efficiency</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span>Capable of testing up to 100 cables simultaneously to save time and increase productivity</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">High Efficiency</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Capable of testing up to 100 cables simultaneously to save time and increase productivity</p>
       </div>
 
        <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/cable_test_rig/failure.webp" alt="Damage & Connectivity Detection" class="w-8 h-auto">
+           <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/cable_test_rig/failure.webp" alt="Damage & Connectivity Detection" class="w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Damage & Connectivity Detection</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Damage & Connectivity Detection</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope: </span>Fault Identification</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications: </span> Automatically detects cable damage, connectivity issues, and performance deviations</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Fault Identification</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Automatically detects cable damage, connectivity issues, and performance deviations</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/cable_test_rig/report_1.webp" alt="Test Report" class="w-8 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/cable_test_rig/report_1.webp" alt="Test Report" class="w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Test Report</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Test Report</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Monitoring & Results</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Provides detailed test reports displayed on a connected monitor for quick and easy analysis</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Monitoring & Results</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Provides detailed test reports displayed on a connected monitor for quick and easy analysis</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/cable_test_rig/tester.webp" alt="Sensor Tester" class="w-10 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/cable_test_rig/tester.webp" alt="Sensor Tester" class="w-10 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Sensor Tester</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Sensor Tester</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Dual Functionality</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span>  Integrated sensor testing capability ensures both cables and sensors are accurately verified</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Dual Functionality</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Integrated sensor testing capability ensures both cables and sensors are accurately verified</p>
       </div>
 
        <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/cable_test_rig/industry.webp" alt="Industry Compliance" class="w-7 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/cable_test_rig/industry.webp" alt="Industry Compliance" class="w-7 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Industry Compliance</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Industry Compliance</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Standards Assurance</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span>   Ensures cables meet industry standards for safety, reliability, and performance</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Standards Assurance</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Ensures cables meet industry standards for safety, reliability, and performance</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/cable_test_rig/friends.webp" alt="User-Friendly Operation" class="w-7 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/cable_test_rig/friends.webp" alt="User-Friendly Operation" class="w-7 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">User-Friendly Operation</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">User-Friendly Operation</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Ease of Use</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span>   Simple interface with automated reporting for minimal operator training</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p> 
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Ease of Use</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Simple interface with automated reporting for minimal operator training</p>
       </div>
 
       <div class="relative bg-[#1A1A1A] 
                   border border-white/10 rounded-xl shadow-md p-5">
         <div class="flex items-center gap-3 mb-3">
-          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center">
-            <img src="./images/products/cable_test_rig/shield.webp" alt="Durability" class="w-8 h-auto">
+          <div class="w-9 h-9 bg-white rounded-xl flex items-center justify-center" data-aos="fade-in" data-aos-delay="100">
+            <img src="./images/products/cable_test_rig/shield.webp" alt="Durability" class="w-8 h-auto" data-aos="fade-in" data-aos-delay="200">
           </div>
-          <h3 class="font-bold text-base">Durability</h3>
+          <h3 class="font-bold text-base" data-aos="fade-down" data-aos-delay="300">Durability</h3>
         </div>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Scope:</span> Long-Term Reliability</p>
-        <p class="text-sm text-justify text-white pt-2"><span class="font-semibold text-white">Specifications:</span> Built with robust components to withstand frequent usage in testing environments</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Scope:</p>
+        <p class="text-sm text-white" data-aos="fade-left" data-aos-delay="500">Long-Term Reliability</p>
+        <p class="font-semibold text-sm text-white pt-2" data-aos="fade-in" data-aos-delay="400">Specifications:</p>
+        <p class="text-sm text-white text-justify" data-aos="fade-left" data-aos-delay="500">Built with robust components to withstand frequent usage in testing environments</p>
       </div>
 
      
