@@ -20,6 +20,9 @@
     <link href="./custom.css" rel="stylesheet" />
 
     <script src="./js/tailwindbrowser.js"></script>
+
+    <script src="./js/aos.js"></script>
+
     <!-- Typed.js for typing effect -->
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
 
@@ -36,8 +39,8 @@
       background: radial-gradient(circle at center, #0a0a0a, #000);
     }
 
-  .header {
-           
+ .header {
+            
   background: rgba(0, 0, 0, 0.3); 
   backdrop-filter: blur(12px);    
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
@@ -64,7 +67,7 @@
             <a href="./Services.html" class="whitespace-nowrap hover:text-[#43C400]">
               Services
             </a>
-            <button onclick="toggleServices()" class="group ml-1 flex flex-shrink-0 items-center">
+            <button id="servicesBtn" onclick="toggleServices()" class="group ml-1 flex flex-shrink-0 items-center">
                <!-- Default chevron -->
               <img src="./images/header/chevron.webp" class="md:w-4 md:h-4 lg:w-4 lg:h-4 xl:w-5 xl:h-5 block group-hover:hidden">
               <!-- Green chevron (hover state) -->
@@ -75,7 +78,7 @@
             <a href="./Products.html" class="whitespace-nowrap hover:text-[#43C400]">
               Products
             </a>
-            <button onclick="toggleProducts()" class="group ml-1 flex flex-shrink-0 items-center">
+            <button id="productsBtn" onclick="toggleProducts()" class="group ml-1 flex flex-shrink-0 items-center">
                <!-- Default chevron -->
               <img src="./images/header/chevron.webp" class="md:w-4 md:h-4 lg:w-4 lg:h-4 xl:w-5 xl:h-5 block group-hover:hidden">
               <!-- Green chevron (hover state) -->
@@ -248,7 +251,7 @@
     class="backdrop hidden hidden fixed top-22 left-0 w-full bg-black/50 
            border-t border-white/20 shadow-lg z-40">
           
-    <div class="flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
+    <div class="max-w-full flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
        <!-- Left: title -->
       <div class="grid grid-cols-1 xl:min-w-[100px] md:pl-[28px] lg:pl-[50px] xl:pl-[75px]">
           <h2 class="md:text-xl lg:text-2xl xl:text-3xl font-bold leading-tight text-white">OUR<br>SERVICES</h2>
@@ -307,7 +310,7 @@
     class="backdrop hidden hidden fixed top-22 left-0 w-full bg-black/50 
            border-t border-white/20 shadow-lg z-40">
          
-    <div class="flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
+    <div class="max-w-full flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
        <!-- Left: title -->       
       <div class="grid grid-cols-1 xl:min-w-[100px] md:pl-[28px] lg:pl-[50px] xl:pl-[75px]">
           <h2 class="md:text-xl lg:text-2xl xl:text-3xl font-bold leading-tight text-white">OUR<br>PRODUCTS</h2>
@@ -386,23 +389,38 @@
 
 </style>
 
-
+      <!--- Dropdown Script For Desktop view --->
 <script>
-   
-    function toggleServices() {
-      const section = document.getElementById("services-section");
-      section.classList.toggle("hidden");
-    }
-  </script>  
+  const servicesSection = document.getElementById("services-section");
+  const productsSection = document.getElementById("products-section");
 
-  <script>
-   
-    function toggleProducts() {
-      const section = document.getElementById("products-section");
-      section.classList.toggle("hidden");
-    }
-  </script>  
+  function toggleServices() {
+    // Close products when opening services
+    productsSection.classList.add("hidden");
+    servicesSection.classList.toggle("hidden");
+  }
 
+  function toggleProducts() {
+    // Close services when opening products
+    servicesSection.classList.add("hidden");
+    productsSection.classList.toggle("hidden");
+  }
+
+  // Close both when clicking outside
+  document.addEventListener("click", function (e) {
+    if (
+      !servicesSection.contains(e.target) &&
+      !productsSection.contains(e.target) &&
+      !e.target.closest("#servicesBtn") &&   // your Services button ID
+      !e.target.closest("#productsBtn")      // your Products button ID
+    ) {
+      servicesSection.classList.add("hidden");
+      productsSection.classList.add("hidden");
+    }
+  });
+</script>
+
+            <!--- Dropdown Script For Mobile view --->
 <script>
   // Mobile menu toggle
   const menuBtn = document.getElementById("menu-btn");
@@ -410,29 +428,52 @@
   const desktopServices = document.getElementById("services-section");
   const desktopProducts = document.getElementById("products-section");
 
+  const mobileServices = document.getElementById("mobile-services");
+  const mobileProducts = document.getElementById("mobile-products");
+
   // Always hide desktop dropdowns when mobile menu is opened
   menuBtn.addEventListener("click", () => {
     mobileMenu.classList.toggle("hidden");
     desktopServices.classList.add("hidden");
     desktopProducts.classList.add("hidden");
+    mobileServices.classList.add("hidden");
+    mobileProducts.classList.add("hidden");
   });
 
-  // Dropdown toggle (for Services, Products etc.)
+  // Dropdown toggle
   const dropdownBtns = document.querySelectorAll("[data-dropdown]");
 
   dropdownBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation(); 
       const dropdownId = btn.getAttribute("data-dropdown");
       const dropdown = document.getElementById(dropdownId);
-      dropdown.classList.toggle("hidden");
 
-      // If mobile Services or Products dropdown is open → hide desktop ones
-      if ((dropdownId === "mobile-services" || dropdownId === "mobile-products") 
-          && !dropdown.classList.contains("hidden")) {
-        desktopServices.classList.add("hidden");
-        desktopProducts.classList.add("hidden");
-      }
+      // Close all dropdowns first
+      mobileServices.classList.add("hidden");
+      mobileProducts.classList.add("hidden");
+      desktopServices.classList.add("hidden");
+      desktopProducts.classList.add("hidden");
+
+      // Toggle only the clicked one
+      dropdown.classList.toggle("hidden");
     });
+  });
+
+  // Close dropdowns on outside click
+  document.addEventListener("click", (e) => {
+    if (
+      !mobileServices.contains(e.target) &&
+      !mobileProducts.contains(e.target) &&
+      !desktopServices.contains(e.target) &&
+      !desktopProducts.contains(e.target) &&
+      !e.target.closest("[data-dropdown]")
+    ) {
+      mobileServices.classList.add("hidden");
+      mobileProducts.classList.add("hidden");
+      desktopServices.classList.add("hidden");
+      desktopProducts.classList.add("hidden");
+    }
   });
 
   // Extra safety: hide desktop dropdowns on window resize to mobile
@@ -444,8 +485,9 @@
   });
 </script>
 
+
      <!-- Hero Section Starts-->
-    <section class="relative h-screen w-full overflow-hidden">
+    <section class="overflow-hidden relative h-screen w-full overflow-hidden">
       <!-- Fullscreen Background Video -->
       <video
         autoplay
@@ -494,7 +536,7 @@
 
     <!--- Discover section - Desktop --->
     <div class="bg-black">
-    <section class="relative text-white items-start justify-start py-4 md:py-8 lg:py-16 overflow-hidden hidden md:block">
+    <section class="overflow-hidden relative text-white items-start justify-start py-4 md:py-8 lg:py-16 overflow-hidden hidden md:block">
            <h2 class="w-full text-xl md:text-2xl lg:text-3xl font-semibold text-gray-300 px-4 md:px-10 lg:px-15 xl:px-20">      
                 Specializes in cutting-edge<br/>
                 IoT applications embedded<br/>
@@ -505,12 +547,12 @@
         <div class="md:pl-15 xl:pl-0 xl:mx-auto flex items-center justify-center mt-8 pt-12">
   
             <!-- Image Section -->
-            <div id="chipImage_d" class="transition-all translate-x-55 duration-700 ease-in-out transform mx-auto">
+            <div id="chipImage_d" class="transition-all translate-x-55 translate-x-0 md:scale-150 lg:scale-120 duration-700 ease-in-out transform mx-auto">
                 <img src="./images/home/chip.webp" alt="Microchip" class="w-220 h-auto">
             </div>
 
              <!-- Hidden Text -->
-            <div id="chipText_d" class="opacity-0 translate-x-20 transition-all duration-700 ease-in-out md:px-10 lg:px-10 xl:px-0">
+            <div id="chipText_d" class="opacity-0 translate-x-20 transition-all duration-700 ease-in-out max-w-lg md:px-10 lg:px-10 xl:px-0">
                 <h2  id="discoverHeading_d"  class="md:text-2xl lg:text-3xl text-white font-semibold mb-6">//Discover Our Solutions</h2>
                 <p class="text-gray-400 text-justify md:text-lg lg:text-xl leading-relaxed">
                     IVA Technos specializes in developing embedded and IoT products for OEMs and industrial applications,
@@ -543,14 +585,14 @@
 
         <!--- Discover section - Mobile View --->
 
-<section class="relative py-4 md:py-8 lg:py-16 text-white overflow-hidden block md:hidden">
+<section class="overflow-hidden relative py-4 md:py-8 lg:py-16 text-white overflow-hidden block md:hidden">
   <!-- Intro Heading -->
   <h2 data-aos="fade-up" class="w-full text-xl md:text-3xl font-semibold text-gray-300 px-6 md:px-20 lg:px-10 xl:px-0 text-center">
     Specializes in cutting-edge IoT, Embedded, Automotive & Web Development
   </h2>
 
   <!-- Content Wrapper -->
-  <div class="mx-auto flex flex-col items-center justify-center gap-8 pt-12">
+  <div class="max-w-6xl mx-auto flex flex-col items-center justify-center gap-8 pt-12">
     
     <!-- Image Section -->
     <div data-aos="zoom-in" data-aos-delay="200">
@@ -558,7 +600,7 @@
     </div>
 
     <!-- Text Section -->
-    <div class="text-center md:text-left px-4">
+    <div class="max-w-lg text-center md:text-left px-4">
       <h2 data-aos="fade-right" data-aos-delay="400" class="text-xl font-semibold mb-6">// Discover Our Solutions</h2>
       <p data-aos="fade-up" data-aos-delay="500" class="text-gray-400 text-lg leading-relaxed text-justify">
         IVA Technos specializes in developing embedded and IoT products, creating automotive applications,
@@ -579,8 +621,8 @@
 }
 </style>
 
- <section id="iot-section" class="justify-start py-4 md:py-8 lg:py-16 overflow-hidden flex">
-  <div class="flex flex-col md:flex-row items-center mx-auto">
+ <section id="iot-section" class="overflow-hidden justify-start py-4 md:py-8 lg:py-16 overflow-hidden flex">
+  <div class="flex flex-col md:flex-row items-center max-w-8xl mx-auto">
     
     <!-- Image -->
     <img id="iotImage"
@@ -591,7 +633,7 @@
     
     <!-- Text -->
     <div id="iotText"
-      class="px-4 md:px-0 text-white md:ml-10 md:mr-10 xl:ml-20 xl:mr-20 mt-6 md:mt-0 opacity-0 translate-x-[100px] transition-all duration-700 ease-out">
+      class="px-4 md:px-0 text-white md:ml-10 md:mr-10 xl:ml-20 xl:mr-20 mt-6 md:mt-0 max-w-lg opacity-0 translate-x-[100px] transition-all duration-700 ease-out">
       <h2 class="text-xl md:text-2xl lg:text-3xl font-semibold mb-4">Embedded and IOT Applications</h2>
       <p class="text-gray-400 text-justify text-lg md:text-lg lg:text-xl leading-relaxed">
         It combine to create smart systems by integrating physical objects with sensors and software, 
@@ -604,8 +646,8 @@
 
             <!------- gps section starts ---------->
 
- <section id="gps-section" class="justify-start py-4 md:py-8 lg:py-16 overflow-hidden flex">
-  <div class="flex flex-col md:flex-row-reverse items-center mx-auto">
+ <section id="gps-section" class="overflow-hidden justify-start py-4 md:py-8 lg:py-16 overflow-hidden flex">
+  <div class="flex flex-col md:flex-row-reverse items-center max-w-8xl mx-auto">
     
     <!-- Image -->
     <img id="gpsImage"
@@ -616,7 +658,7 @@
     
     <!-- Text -->
     <div id="gpsText"
-      class="px-4 md:px-0 text-white md:ml-10 md:mr-10 xl:ml-20 xl:mr-20 mt-6 md:mt-0 opacity-0 translate-x-[100px] transition-all duration-700 ease-out">
+      class="px-4 md:px-0 text-white md:ml-10 md:mr-10 xl:ml-20 xl:mr-20 mt-6 md:mt-0 max-w-lg opacity-0 translate-x-[100px] transition-all duration-700 ease-out">
       <h2 class="text-xl md:text-2xl lg:text-3xl font-semibold mb-4">Automotive Services</h2>
       <p class="text-gray-400 text-justify text-lg md:text-lg lg:text-xl leading-relaxed">
         It encompass a range of solutions aimed at maintaining and improving
@@ -631,8 +673,8 @@
 
             <!------- Application Section Starts --------->
 
- <section id="application-section" class="justify-start py-4 md:py-8 lg:py-16 overflow-hidden flex bg-black">
-  <div class="flex flex-col md:flex-row items-center mx-auto">
+ <section id="application-section" class="overflow-hidden justify-start py-4 md:py-8 lg:py-16 overflow-hidden flex bg-black">
+  <div class="flex flex-col md:flex-row items-center max-w-8xl mx-auto">
     
     <!-- Image -->
     <img id="applicationImage"
@@ -643,7 +685,7 @@
     
     <!-- Text -->
     <div id="applicationText"
-      class="px-4 md:px-0 text-white md:ml-10 md:mr-10 xl:ml-20 xl:mr-20 mt-6 md:mt-0 opacity-0 translate-x-[100px] transition-all duration-700 ease-out">
+      class="px-4 md:px-0 text-white md:ml-10 md:mr-10 xl:ml-20 xl:mr-20 mt-6 md:mt-0 max-w-md opacity-0 translate-x-[100px] transition-all duration-700 ease-out">
       <h2 class="text-xl md:text-2xl lg:text-3xl font-semibold mb-4">Web and Mobile Applications</h2>
       <p class="text-gray-400 text-justify text-lg md:text-lg lg:text-xl leading-relaxed">
         Web and Mobile App Developement focuses on creating responsive, user-friendly 
@@ -727,7 +769,7 @@
 
 
  <script>
-    // 🔹 Typing effect
+    //  Typing effect
     var typed = new Typed("#typed", {
       strings: [
         "<span class='text-[#298000]'>Innovative Design</span>",
@@ -826,12 +868,12 @@
 
     if (sectionTop < window.innerHeight - triggerOffset) {
       // Move image to left
-      chipImage_d.classList.add('md:translate-x-[0px]','lg:translate-x-[-30px]','xl:translate-x-[-100px]','md:scale-130','lg:scale-100');
+      chipImage_d.classList.add('md:translate-x-[0px]','lg:translate-x-[-30px]','xl:translate-x-[-80px]','md:scale-130','lg:scale-80');
       chipImage_d.classList.remove('mx-auto','translate-x-0','md:scale-150','lg:scale-120');
 
       // Show text with slide from right
       chipText_d.classList.remove('opacity-0', 'translate-x-20');
-      chipText_d.classList.add('opacity-100', 'translate-x-0');
+      chipText_d.classList.add('opacity-100', 'translate-x-0','lg:translate-x-[-20px]');
 
        // Trigger heading animation
         discoverHeading_d.classList.add('fade-in-down');

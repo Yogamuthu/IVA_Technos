@@ -38,14 +38,14 @@
 
 
   <!-- Header -->
-  <header class="header absolute fixed md:sticky top-0 left-0 w-full shadow-md z-50">
+  <header class="header absolute fixed top-0 left-0 w-full shadow-md z-50">
     <div class="flex px-6 py-3 justify-between md:justify-around mx-auto md:px-4 md:py-4">         
         <a href="#" class="flex flex-shrink-0 items-center">
          <img src="./images/header/ivalogo.webp" alt="iVA Technos Logo" class="h-15 w-15 md:h-16 md:w-16 lg:h-18 lg:w-18">
         </a>    
 
         <nav class="hidden md:flex items-center md:text-sm lg:text-lg text-white xl:ms-20 xl:pl-10">
-          <a href="./index.html" class="whitespace-nowrap hover:text-[#43C400] md:px-4 lg:px-5 xl:px-6">      
+          <a href="./index.html" class="relative font-medium whitespace-nowrap w-fit after:content-[''] after:block after:w-6 after:h-[2px] after:bg-[#298000] after:mx-auto md:px-4 lg:px-5 xl:px-6">      
             Home
           </a>
           <a href="./About_Us.html" class="whitespace-nowrap hover:text-[#43C400] md:px-4 lg:px-5 xl:px-6">About Us</a>
@@ -53,7 +53,7 @@
             <a href="./Services.html" class="whitespace-nowrap hover:text-[#43C400]">
               Services
             </a>
-            <button onclick="toggleServices()" class="group ml-1 flex flex-shrink-0 items-center">
+            <button id="servicesBtn" onclick="toggleServices()" class="group ml-1 flex flex-shrink-0 items-center">
                <!-- Default chevron -->
               <img src="./images/header/chevron.webp" class="md:w-4 md:h-4 lg:w-4 lg:h-4 xl:w-5 xl:h-5 block group-hover:hidden">
               <!-- Green chevron (hover state) -->
@@ -64,14 +64,14 @@
             <a href="./Products.html" class="whitespace-nowrap hover:text-[#43C400]">
               Products
             </a>
-            <button onclick="toggleProducts()" class="group ml-1 flex flex-shrink-0 items-center">
+            <button id="productsBtn" onclick="toggleProducts()" class="group ml-1 flex flex-shrink-0 items-center">
                <!-- Default chevron -->
               <img src="./images/header/chevron.webp" class="md:w-4 md:h-4 lg:w-4 lg:h-4 xl:w-5 xl:h-5 block group-hover:hidden">
               <!-- Green chevron (hover state) -->
               <img src="./images/header/chevron_green.webp" class="md:w-4 md:h-4 lg:w-4 lg:h-4 xl:w-5 xl:h-5 hidden group-hover:block">
             </button>
           </div>
-          <a href="./Careers.html" class="relative font-medium whitespace-nowrap w-fit after:content-[''] after:block after:w-6 after:h-[2px] after:bg-[#298000] after:mx-auto md:px-4 lg:px-5 xl:px-6">Careers</a>
+          <a href="./Careers.html" class="whitespace-nowrap hover:text-[#43C400] md:px-4 lg:px-5 xl:px-6">Careers</a>
           <a href="./Contact.html" class="whitespace-nowrap hover:text-[#43C400] md:px-4 lg:px-5 xl:px-6">Contact</a>
       
           <a href="call.html" class="md:mr-5 md:ms-2 lg:ms-4 xl:ms-20 xl:pl-10">
@@ -94,7 +94,9 @@
     <div id="mobile-menu" class="hidden md:hidden bg-black/30  backdrop-blur-lg text-white  border-t border-white/20 px-7 py-4 space-y-3  
            shadow-lg z-40">
 
-      <a href="./index.html" class="block hover:text-[#43C400]">Home</a>
+      <a href="./index.html"  class="relative inline-block font-medium whitespace-nowrap w-fit 
+          after:content-[''] after:absolute after:left-1/2 after:bottom-0 
+          after:-translate-x-1/2 after:w-6 after:h-[2px] after:bg-[#298000]">Home</a>
       <a href="./About_Us.html" class="block hover:text-[#43C400]">About Us</a>
 
       <!-- Mobile Services dropdown -->
@@ -216,9 +218,7 @@
         </div>
       </div>
 
-      <a href="./Careers.html"  class="relative inline-block font-medium whitespace-nowrap w-fit 
-          after:content-[''] after:absolute after:left-1/2 after:bottom-0 
-          after:-translate-x-1/2 after:w-6 after:h-[2px] after:bg-[#298000]">Careers</a>
+      <a href="./Careers.html" class="block hover:text-[#43C400]">Careers</a>
       <a href="./Contact.html" class="block hover:text-[#43C400]">Contact</a><br/>
 
       <a href="#">
@@ -237,7 +237,7 @@
     class="backdrop hidden hidden fixed top-22 left-0 w-full bg-black/50 
            border-t border-white/20 shadow-lg z-40">
           
-    <div class="flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
+    <div class="max-w-full flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
        <!-- Left: title -->
       <div class="grid grid-cols-1 xl:min-w-[100px] md:pl-[28px] lg:pl-[50px] xl:pl-[75px]">
           <h2 class="md:text-xl lg:text-2xl xl:text-3xl font-bold leading-tight text-white">OUR<br>SERVICES</h2>
@@ -296,7 +296,7 @@
     class="backdrop hidden hidden fixed top-22 left-0 w-full bg-black/50 
            border-t border-white/20 shadow-lg z-40">
          
-    <div class="flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
+    <div class="max-w-full flex items-start mx-auto md:gap-4 lg:gap-6 xl:gap-6 px-0 py-10">
        <!-- Left: title -->       
       <div class="grid grid-cols-1 xl:min-w-[100px] md:pl-[28px] lg:pl-[50px] xl:pl-[75px]">
           <h2 class="md:text-xl lg:text-2xl xl:text-3xl font-bold leading-tight text-white">OUR<br>PRODUCTS</h2>
@@ -375,23 +375,38 @@
 
 </style>
 
-
+      <!--- Dropdown Script For Desktop view --->
 <script>
-   
-    function toggleServices() {
-      const section = document.getElementById("services-section");
-      section.classList.toggle("hidden");
-    }
-  </script>  
+  const servicesSection = document.getElementById("services-section");
+  const productsSection = document.getElementById("products-section");
 
-  <script>
-   
-    function toggleProducts() {
-      const section = document.getElementById("products-section");
-      section.classList.toggle("hidden");
-    }
-  </script>  
+  function toggleServices() {
+    // Close products when opening services
+    productsSection.classList.add("hidden");
+    servicesSection.classList.toggle("hidden");
+  }
 
+  function toggleProducts() {
+    // Close services when opening products
+    servicesSection.classList.add("hidden");
+    productsSection.classList.toggle("hidden");
+  }
+
+  // Close both when clicking outside
+  document.addEventListener("click", function (e) {
+    if (
+      !servicesSection.contains(e.target) &&
+      !productsSection.contains(e.target) &&
+      !e.target.closest("#servicesBtn") &&   // your Services button ID
+      !e.target.closest("#productsBtn")      // your Products button ID
+    ) {
+      servicesSection.classList.add("hidden");
+      productsSection.classList.add("hidden");
+    }
+  });
+</script>
+
+            <!--- Dropdown Script For Mobile view --->
 <script>
   // Mobile menu toggle
   const menuBtn = document.getElementById("menu-btn");
@@ -399,29 +414,52 @@
   const desktopServices = document.getElementById("services-section");
   const desktopProducts = document.getElementById("products-section");
 
+  const mobileServices = document.getElementById("mobile-services");
+  const mobileProducts = document.getElementById("mobile-products");
+
   // Always hide desktop dropdowns when mobile menu is opened
   menuBtn.addEventListener("click", () => {
     mobileMenu.classList.toggle("hidden");
     desktopServices.classList.add("hidden");
     desktopProducts.classList.add("hidden");
+    mobileServices.classList.add("hidden");
+    mobileProducts.classList.add("hidden");
   });
 
-  // Dropdown toggle (for Services, Products etc.)
+  // Dropdown toggle
   const dropdownBtns = document.querySelectorAll("[data-dropdown]");
 
   dropdownBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation(); 
       const dropdownId = btn.getAttribute("data-dropdown");
       const dropdown = document.getElementById(dropdownId);
-      dropdown.classList.toggle("hidden");
 
-      // If mobile Services or Products dropdown is open → hide desktop ones
-      if ((dropdownId === "mobile-services" || dropdownId === "mobile-products") 
-          && !dropdown.classList.contains("hidden")) {
-        desktopServices.classList.add("hidden");
-        desktopProducts.classList.add("hidden");
-      }
+      // Close all dropdowns first
+      mobileServices.classList.add("hidden");
+      mobileProducts.classList.add("hidden");
+      desktopServices.classList.add("hidden");
+      desktopProducts.classList.add("hidden");
+
+      // Toggle only the clicked one
+      dropdown.classList.toggle("hidden");
     });
+  });
+
+  // Close dropdowns on outside click
+  document.addEventListener("click", (e) => {
+    if (
+      !mobileServices.contains(e.target) &&
+      !mobileProducts.contains(e.target) &&
+      !desktopServices.contains(e.target) &&
+      !desktopProducts.contains(e.target) &&
+      !e.target.closest("[data-dropdown]")
+    ) {
+      mobileServices.classList.add("hidden");
+      mobileProducts.classList.add("hidden");
+      desktopServices.classList.add("hidden");
+      desktopProducts.classList.add("hidden");
+    }
   });
 
   // Extra safety: hide desktop dropdowns on window resize to mobile
@@ -432,7 +470,6 @@
     }
   });
 </script>
-
 
 
     <section class="overflow-hidden mx-auto px-8 py-6 md:px-7 md:py-8 lg:px-13 lg:py-10 xl:px-20 xl:py-10 mt-[70px] md:mt-0">
