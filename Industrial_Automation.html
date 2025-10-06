@@ -82,10 +82,17 @@
           </a>
       </nav>
 
-      <!-- Mobile Hamburger -->
-      <button id="menu-btn" class="text-white md:hidden text-2xl focus:outline-none">
-        <img src="./images/mobile_view/hamburger.webp" class="h-15 w-15">
+       <!-- Mobile Hamburger -->
+      <button
+        id="menu-btn"
+        class="relative w-10 flex items-center justify-center md:hidden focus:outline-none transition-transform duration-300 hover:scale-110"
+       
+        aria-label="Toggle Menu"
+      >
+        <img id="menu-icon-img" src="./images/mobile_view/hamburger.webp" alt="Menu" class="w-10 absolute transition-transform duration-300">
+        
       </button>
+
 
     </div>
 
@@ -419,65 +426,99 @@
 
             <!--- Dropdown Script For Mobile view --->
 <script>
-  // Mobile menu toggle
   const menuBtn = document.getElementById("menu-btn");
+  const menuIconImg = document.getElementById("menu-icon-img");
   const mobileMenu = document.getElementById("mobile-menu");
+  const dropdownBtns = document.querySelectorAll("[data-dropdown]");
+
+  
   const desktopServices = document.getElementById("services-section");
   const desktopProducts = document.getElementById("products-section");
-
   const mobileServices = document.getElementById("mobile-services");
   const mobileProducts = document.getElementById("mobile-products");
 
-  // Always hide dropdowns when mobile menu is opened
-  menuBtn.addEventListener("click", () => {
+ 
+  menuBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const isOpen = menuBtn.classList.toggle("open");
     mobileMenu.classList.toggle("hidden");
-    desktopServices.classList.add("hidden");
-    desktopProducts.classList.add("hidden");
-    mobileServices.classList.add("hidden");
-    mobileProducts.classList.add("hidden");
+
+   
+    if (isOpen) {
+      menuIconImg.src = "./images/mobile_view/close.png";
+      menuIconImg.classList.remove("w-10", "h-10");
+      menuIconImg.classList.add("w-5", "h-5"); 
+    } else {
+      menuIconImg.src = "./images/mobile_view/hamburger.webp"; 
+      menuIconImg.classList.remove("w-5", "h-5");
+      menuIconImg.classList.add("w-10", "h-10"); 
+    }
+
+    
+    dropdownBtns.forEach(btn => {
+      const id = btn.getAttribute("data-dropdown");
+      document.getElementById(id).classList.add("hidden");
+      const iconImg = btn.querySelector("img");
+      if (iconImg) iconImg.classList.remove("rotate-180");
+    });
+
+    [mobileServices, mobileProducts, desktopServices, desktopProducts].forEach(el => el.classList.add("hidden"));
   });
 
-  // Dropdown toggle
-  const dropdownBtns = document.querySelectorAll("[data-dropdown]");
-
+  
   dropdownBtns.forEach((btn) => {
     btn.addEventListener("click", (e) => {
-      e.stopPropagation(); 
+      e.stopPropagation();
       const dropdownId = btn.getAttribute("data-dropdown");
       const dropdown = document.getElementById(dropdownId);
+      const icon = btn.querySelector("img");
 
       const isOpen = !dropdown.classList.contains("hidden");
 
-      // Close all dropdowns first
-      mobileServices.classList.add("hidden");
-      mobileProducts.classList.add("hidden");
-      desktopServices.classList.add("hidden");
-      desktopProducts.classList.add("hidden");
+      
+      dropdownBtns.forEach(b => {
+        const id = b.getAttribute("data-dropdown");
+        if (id !== dropdownId) {
+          document.getElementById(id).classList.add("hidden");
+          const otherIcon = b.querySelector("img");
+          if(otherIcon) otherIcon.classList.remove("rotate-180");
+        }
+      });
 
-      // If the clicked one was not open → open it
-      if (!isOpen) {
-        dropdown.classList.remove("hidden");
-      }
+      [mobileServices, mobileProducts, desktopServices, desktopProducts].forEach(el => el.classList.add("hidden"));
+
+    
+      if (!isOpen) dropdown.classList.remove("hidden");
+      if(icon) icon.classList.toggle("rotate-180");
     });
   });
 
-  // Close dropdowns on outside click
+  
   document.addEventListener("click", (e) => {
-    if (
-      !mobileServices.contains(e.target) &&
-      !mobileProducts.contains(e.target) &&
-      !desktopServices.contains(e.target) &&
-      !desktopProducts.contains(e.target) &&
-      !e.target.closest("[data-dropdown]")
-    ) {
-      mobileServices.classList.add("hidden");
-      mobileProducts.classList.add("hidden");
-      desktopServices.classList.add("hidden");
-      desktopProducts.classList.add("hidden");
+    const isClickInsideMenu = mobileMenu.contains(e.target) || menuBtn.contains(e.target);
+
+    if (!isClickInsideMenu) {
+      mobileMenu.classList.add("hidden");
+      menuBtn.classList.remove("open");
+
+     
+      menuIconImg.src = "./images/mobile_view/hamburger.webp";
+      menuIconImg.classList.remove("w-5","h-5");
+      menuIconImg.classList.add("w-10","h-10");
+
+   
+      dropdownBtns.forEach(btn => {
+        const id = btn.getAttribute("data-dropdown");
+        document.getElementById(id).classList.add("hidden");
+        const icon = btn.querySelector("img");
+        if(icon) icon.classList.remove("rotate-180");
+      });
+
+      [mobileServices, mobileProducts, desktopServices, desktopProducts].forEach(el => el.classList.add("hidden"));
     }
   });
 
-  // Extra safety: hide desktop dropdowns on window resize to mobile
+  
   window.addEventListener("resize", () => {
     if (window.innerWidth < 768) {
       desktopServices.classList.add("hidden");
