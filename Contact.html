@@ -53,7 +53,7 @@
             <a href="./Services.html" class="whitespace-nowrap hover:text-[#43C400]">
               Services
             </a>
-            <button id="servicesBtn" onclick="toggleServices()" class="group ml-1 flex flex-shrink-0 items-center">
+            <button id="servicesBtn" onclick="toggleServices()" class="group ml-1 flex flex-shrink-0 items-center cursor-pointer">
                <!-- Default chevron -->
               <img src="./images/header/chevron.webp" class="md:w-4 md:h-4 lg:w-4 lg:h-4 xl:w-5 xl:h-5 block group-hover:hidden">
               <!-- Green chevron (hover state) -->
@@ -64,7 +64,7 @@
             <a href="./Products.html" class="whitespace-nowrap hover:text-[#43C400]">
               Products
             </a>
-            <button id="productsBtn" onclick="toggleProducts()" class="group ml-1 flex flex-shrink-0 items-center">
+            <button id="productsBtn" onclick="toggleProducts()" class="group ml-1 flex flex-shrink-0 items-center cursor-pointer">
                <!-- Default chevron -->
               <img src="./images/header/chevron.webp" class="md:w-4 md:h-4 lg:w-4 lg:h-4 xl:w-5 xl:h-5 block group-hover:hidden">
               <!-- Green chevron (hover state) -->
@@ -374,12 +374,58 @@
     </div>
   </section>
 
+
 <style>
   .backdrop {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
 
+ /* Slide-down fade-in animation */
+    @keyframes menuSlideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Slide-up fade-out animation */
+    @keyframes menuSlideUp {
+      from {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      to {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+    }
+
+    .menu-open {
+      animation: menuSlideDown 0.35s ease-out forwards;
+    }
+    .menu-close {
+      animation: menuSlideUp 0.25s ease-in forwards;
+    }
+
+    /* Dropdown fade-down */
+    @keyframes fadeDown {
+      from {
+        opacity: 0;
+        transform: translateY(-8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .fade-down {
+      animation: fadeDown 0.25s ease-out forwards;
+    }
 </style>
 
 
@@ -434,30 +480,38 @@
   const mobileMenu = document.getElementById("mobile-menu");
   const dropdownBtns = document.querySelectorAll("[data-dropdown]");
 
-  
   const desktopServices = document.getElementById("services-section");
   const desktopProducts = document.getElementById("products-section");
   const mobileServices = document.getElementById("mobile-services");
   const mobileProducts = document.getElementById("mobile-products");
 
- 
+  // Toggle mobile menu open/close with fade animation
   menuBtn.addEventListener("click", (e) => {
     e.stopPropagation();
-    const isOpen = menuBtn.classList.toggle("open");
-    mobileMenu.classList.toggle("hidden");
+    const isOpen = mobileMenu.classList.contains("hidden");
 
-   
     if (isOpen) {
+      // Open menu with animation
+      mobileMenu.classList.remove("hidden", "menu-close");
+      mobileMenu.classList.add("menu-open");
+      mobileMenu.style.opacity = "1";
+
       menuIconImg.src = "./images/mobile_view/close.png";
-      menuIconImg.classList.remove("w-10", "h-10");
-      menuIconImg.classList.add("w-5", "h-5"); 
+      menuIconImg.classList.replace("w-10", "w-5");
+      menuIconImg.classList.replace("h-10", "h-5");
     } else {
-      menuIconImg.src = "./images/mobile_view/hamburger.webp"; 
-      menuIconImg.classList.remove("w-5", "h-5");
-      menuIconImg.classList.add("w-10", "h-10"); 
+      // Close menu with animation
+      mobileMenu.classList.remove("menu-open");
+      mobileMenu.classList.add("menu-close");
+      mobileMenu.style.opacity = "0";
+      setTimeout(() => mobileMenu.classList.add("hidden"), 250);
+
+      menuIconImg.src = "./images/mobile_view/hamburger.webp";
+      menuIconImg.classList.replace("w-5", "w-10");
+      menuIconImg.classList.replace("h-5", "h-10");
     }
 
-    
+    // Reset dropdowns
     dropdownBtns.forEach(btn => {
       const id = btn.getAttribute("data-dropdown");
       document.getElementById(id).classList.add("hidden");
@@ -468,48 +522,53 @@
     [mobileServices, mobileProducts, desktopServices, desktopProducts].forEach(el => el.classList.add("hidden"));
   });
 
-  
-  dropdownBtns.forEach((btn) => {
+  // Dropdown toggle (with fade-down animation)
+  dropdownBtns.forEach(btn => {
     btn.addEventListener("click", (e) => {
       e.stopPropagation();
       const dropdownId = btn.getAttribute("data-dropdown");
       const dropdown = document.getElementById(dropdownId);
       const icon = btn.querySelector("img");
-
       const isOpen = !dropdown.classList.contains("hidden");
 
-      
+      // Close all other dropdowns
       dropdownBtns.forEach(b => {
         const id = b.getAttribute("data-dropdown");
+        const d = document.getElementById(id);
         if (id !== dropdownId) {
-          document.getElementById(id).classList.add("hidden");
-          const otherIcon = b.querySelector("img");
-          if(otherIcon) otherIcon.classList.remove("rotate-180");
+          d.classList.add("hidden");
+          b.querySelector("img")?.classList.remove("rotate-180");
         }
       });
 
       [mobileServices, mobileProducts, desktopServices, desktopProducts].forEach(el => el.classList.add("hidden"));
 
-    
-      if (!isOpen) dropdown.classList.remove("hidden");
-      if(icon) icon.classList.toggle("rotate-180");
+      // Toggle selected dropdown
+      if (isOpen) {
+        dropdown.classList.add("hidden");
+        icon?.classList.remove("rotate-180");
+      } else {
+        dropdown.classList.remove("hidden");
+        dropdown.classList.add("fade-down");
+        icon?.classList.add("rotate-180");
+      }
     });
   });
 
-  
+  // Close menu when clicking outside
   document.addEventListener("click", (e) => {
     const isClickInsideMenu = mobileMenu.contains(e.target) || menuBtn.contains(e.target);
 
     if (!isClickInsideMenu) {
-      mobileMenu.classList.add("hidden");
+      mobileMenu.classList.add("menu-close");
+      mobileMenu.style.opacity = "0";
+      setTimeout(() => mobileMenu.classList.add("hidden"), 250);
+
       menuBtn.classList.remove("open");
-
-     
       menuIconImg.src = "./images/mobile_view/hamburger.webp";
-      menuIconImg.classList.remove("w-5","h-5");
-      menuIconImg.classList.add("w-10","h-10");
+      menuIconImg.classList.replace("w-5","w-10");
+      menuIconImg.classList.replace("h-5","h-10");
 
-   
       dropdownBtns.forEach(btn => {
         const id = btn.getAttribute("data-dropdown");
         document.getElementById(id).classList.add("hidden");
@@ -521,7 +580,7 @@
     }
   });
 
-  
+  // Hide desktop dropdowns in mobile view
   window.addEventListener("resize", () => {
     if (window.innerWidth < 768) {
       desktopServices.classList.add("hidden");
