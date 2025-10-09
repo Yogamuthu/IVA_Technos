@@ -919,14 +919,6 @@ arrowBtns.forEach(btn => {
     });
 });
 
-// Save the original items
-const originalItems = carouse.innerHTML;
-
-// Append the original items 3 extra times (total = 4 sets)
-for (let i = 0; i < 3; i++) {
-  carouse.innerHTML += originalItems;
-}
-
 const dragStart = (e) => {
     isDragging = true;
     carouse.classList.add("dragging");
