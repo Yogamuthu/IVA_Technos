@@ -730,17 +730,33 @@
 <!-- ================= CUSTOM STYLES ================= -->
 <style>
   /* Expertise box styling */
-  .expertise-box {
+ .expertise-box {
    
     flex-shrink: 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: #0D1F08;
-    border-right: 1px solid #298000;
-    transition: transform 0.3s ease;
+    background: linear-gradient(135deg, #0D1F08,  #298000, #0D1F08);
+    background-size: 300% 300%;
+    border-right: 1px solid #0D1F08;
+    box-shadow: 0 0 20px rgba(13, 31, 8, 0.22);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: gradientFlow 6s ease infinite;
   }
+
+/* Gradient movement keyframes */
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
   
   /* Optional: hide scrollbar */
 .no-scrollbar::-webkit-scrollbar {
